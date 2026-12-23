@@ -5,62 +5,33 @@
 	(uuid "89f1eae6-f89d-4786-a3c3-24369c704c07")
 	(paper "A2")
 	(lib_symbols
-		(symbol "LED:WS2812B-2020"
-			(pin_names
-				(offset 0.254)
-			)
+		(symbol "PCM_marbastlib-mx:MX_SK6812MINI-E"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 5.08 5.715 0)
+			(property "Reference" "LED"
+				(at 3.175 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right bottom)
 				)
 			)
-			(property "Value" "WS2812B-2020"
-				(at 1.27 -5.715 0)
+			(property "Value" "MX_SK6812MINI-E"
+				(at 10.16 -6.985 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-				(at 1.27 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-				(at 2.54 -9.525 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(property "Footprint" "PCM_marbastlib-mx:LED_MX_6028R"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -71,7 +42,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "RGB LED NeoPixel Nano addressable"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -82,7 +53,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED*WS2812*-2020_PLCC4*"
+			(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -93,7 +64,18 @@
 					)
 				)
 			)
-			(symbol "WS2812B-2020_0_0"
+			(property "ki_keywords" "reverse mount led revmount rgb"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MX_SK6812MINI-E_0_0"
 				(text "RGB"
 					(at 2.286 -4.191 0)
 					(effects
@@ -103,7 +85,18 @@
 					)
 				)
 			)
-			(symbol "WS2812B-2020_0_1"
+			(symbol "MX_SK6812MINI-E_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 1.778 -2.54)
@@ -188,23 +181,12 @@
 						(type none)
 					)
 				)
-				(rectangle
-					(start 5.08 5.08)
-					(end -5.08 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
 			)
-			(symbol "WS2812B-2020_1_1"
-				(pin output line
-					(at 7.62 0 180)
+			(symbol "MX_SK6812MINI-E_1_1"
+				(pin power_in line
+					(at 0 7.62 270)
 					(length 2.54)
-					(name "DOUT"
+					(name "VDD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -219,10 +201,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -7.62 90)
+				(pin output line
+					(at 7.62 0 180)
 					(length 2.54)
-					(name "VSS"
+					(name "DOUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -256,9 +238,9 @@
 					)
 				)
 				(pin power_in line
-					(at 0 7.62 270)
+					(at 0 -7.62 90)
 					(length 2.54)
-					(name "VDD"
+					(name "VSS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -392,24 +374,6 @@
 		(uuid "2b0c4f18-5678-4aff-9fb2-cff69652ac6c")
 	)
 	(junction
-		(at 24.13 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3066bec0-d48c-447d-88fd-4a7d4ece9ee6")
-	)
-	(junction
-		(at 17.78 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "31602482-f976-47e8-9fac-72eae0c93deb")
-	)
-	(junction
-		(at 24.13 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3160b909-853a-4b8f-be6f-3124464f63dc")
-	)
-	(junction
 		(at 133.35 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -464,10 +428,22 @@
 		(uuid "598420e3-babc-4fe6-aec4-cd9a0a9bd84d")
 	)
 	(junction
+		(at 38.1 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5b784665-d67a-4d4e-8f36-bf49f48b60df")
+	)
+	(junction
 		(at 323.85 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5c04d022-e374-4386-9079-8e3e12346a86")
+	)
+	(junction
+		(at 17.78 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5d88ccc9-80b2-46c6-8662-fc3e316f70f8")
 	)
 	(junction
 		(at 450.85 38.1)
@@ -500,12 +476,6 @@
 		(uuid "6c194be7-7a18-4c34-9620-2d956d10b1ec")
 	)
 	(junction
-		(at 17.78 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6c1fd092-9cd9-40f6-a45b-211b76a480b0")
-	)
-	(junction
 		(at 482.6 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -536,12 +506,6 @@
 		(uuid "73286ac3-ca73-4f18-9625-fac2ff3c3e81")
 	)
 	(junction
-		(at 17.78 38.1)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7400c71a-67ec-4dc7-9d14-83fdbc479393")
-	)
-	(junction
 		(at 196.85 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -570,6 +534,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7d8f65fa-c6f1-4310-9cc0-b6aa3e34280c")
+	)
+	(junction
+		(at 17.78 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ffb97ed-2418-4e65-8246-9d2aeb5d0432")
 	)
 	(junction
 		(at 482.6 55.88)
@@ -624,6 +594,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90633838-d60b-489c-b6e8-8ba70a6f254b")
+	)
+	(junction
+		(at 24.13 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "92550a80-5dbc-41d0-9907-12033645f8bd")
 	)
 	(junction
 		(at 450.85 73.66)
@@ -692,6 +668,12 @@
 		(uuid "ad43d946-ea57-4c2e-8d84-93944fd75310")
 	)
 	(junction
+		(at 24.13 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af00bac3-d0df-4a99-b08f-8d29c2c05197")
+	)
+	(junction
 		(at 133.35 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -710,16 +692,16 @@
 		(uuid "b4f1c63d-d8fd-4beb-9fbb-d0c822318567")
 	)
 	(junction
+		(at 17.78 38.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b5784528-f54b-406e-80af-349d42784a1c")
+	)
+	(junction
 		(at 228.6 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba9b9ed5-fb38-48fb-96fd-cd15c40b4e61")
-	)
-	(junction
-		(at 38.1 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb4bcc01-6a5e-4176-b774-7b4f2d71c222")
 	)
 	(junction
 		(at 228.6 109.22)
@@ -1025,13 +1007,23 @@
 	)
 	(wire
 		(pts
-			(xy 323.85 55.88) (xy 323.85 58.42)
+			(xy 323.85 73.66) (xy 323.85 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "079347d2-6539-4cc2-91ca-f8e69e120bff")
+	)
+	(wire
+		(pts
+			(xy 69.85 55.88) (xy 69.85 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "081a2b0a-0287-487d-81ed-ddbcc46562c1")
 	)
 	(wire
 		(pts
@@ -1085,16 +1077,6 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 144.78) (xy 17.78 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ceb2219-e835-4f5d-b929-4afd2afc9ff7")
-	)
-	(wire
-		(pts
 			(xy 165.1 91.44) (xy 165.1 93.98)
 		)
 		(stroke
@@ -1105,7 +1087,7 @@
 	)
 	(wire
 		(pts
-			(xy 419.1 55.88) (xy 419.1 58.42)
+			(xy 419.1 73.66) (xy 419.1 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1185,7 +1167,7 @@
 	)
 	(wire
 		(pts
-			(xy 292.1 55.88) (xy 292.1 58.42)
+			(xy 292.1 73.66) (xy 292.1 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1235,6 +1217,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 55.88) (xy 38.1 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "156e31fd-eeb0-4dae-9d63-847901966b51")
+	)
+	(wire
+		(pts
 			(xy 284.48 66.04) (xy 267.97 66.04)
 		)
 		(stroke
@@ -1252,6 +1244,16 @@
 			(type default)
 		)
 		(uuid "1668b160-40d9-4377-bbeb-2556c7020ea2")
+	)
+	(wire
+		(pts
+			(xy 450.85 55.88) (xy 450.85 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16b1b456-d5e4-45b7-bdf6-1e9e1f847b2e")
 	)
 	(wire
 		(pts
@@ -1315,7 +1317,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 55.88) (xy 133.35 58.42)
+			(xy 133.35 73.66) (xy 133.35 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1335,7 +1337,7 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 55.88) (xy 387.35 58.42)
+			(xy 387.35 73.66) (xy 387.35 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1385,7 +1387,7 @@
 	)
 	(wire
 		(pts
-			(xy 450.85 55.88) (xy 450.85 58.42)
+			(xy 450.85 73.66) (xy 450.85 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1525,6 +1527,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 55.88) (xy 228.6 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2c1610ed-99ff-40af-9f11-a661ce6c2ec5")
+	)
+	(wire
+		(pts
 			(xy 323.85 124.46) (xy 323.85 127)
 		)
 		(stroke
@@ -1555,7 +1567,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 55.88) (xy 101.6 58.42)
+			(xy 101.6 73.66) (xy 101.6 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1575,7 +1587,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 55.88) (xy 260.35 58.42)
+			(xy 260.35 73.66) (xy 260.35 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1592,6 +1604,16 @@
 			(type default)
 		)
 		(uuid "31f7683c-41fc-4ddd-9b35-fce5f6c04bd2")
+	)
+	(wire
+		(pts
+			(xy 355.6 55.88) (xy 355.6 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32ec780f-fb31-41fe-a5c7-466e105fe203")
 	)
 	(wire
 		(pts
@@ -1632,26 +1654,6 @@
 			(type default)
 		)
 		(uuid "34624df4-1173-479c-84f3-2c3894e25bb8")
-	)
-	(wire
-		(pts
-			(xy 24.13 55.88) (xy 24.13 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "354152f2-93e5-4dd9-9de0-ad2ec163ae5b")
-	)
-	(wire
-		(pts
-			(xy 17.78 25.4) (xy 17.78 38.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "36940b1e-816b-4a0a-9610-32510963f1c9")
 	)
 	(wire
 		(pts
@@ -1905,6 +1907,16 @@
 	)
 	(wire
 		(pts
+			(xy 292.1 55.88) (xy 292.1 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d680434-2ca7-4346-9862-c34aba7fdcef")
+	)
+	(wire
+		(pts
 			(xy 165.1 127) (xy 196.85 127)
 		)
 		(stroke
@@ -1925,13 +1937,13 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 109.22) (xy 17.78 73.66)
+			(xy 17.78 73.66) (xy 17.78 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4fea2558-c1aa-46fa-a1ee-3760f14b682d")
+		(uuid "5002b6d1-3ed4-49e1-aa7e-fc7c52174dd1")
 	)
 	(wire
 		(pts
@@ -1992,6 +2004,16 @@
 			(type default)
 		)
 		(uuid "57dc9787-65f9-4519-88c3-8b59dd74abc9")
+	)
+	(wire
+		(pts
+			(xy 387.35 55.88) (xy 387.35 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d1488b-b145-404e-bfa2-661b1029b46e")
 	)
 	(wire
 		(pts
@@ -2125,16 +2147,6 @@
 	)
 	(wire
 		(pts
-			(xy 521.97 116.84) (xy 521.97 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "62e8f800-87a6-4743-a2f3-c67daa8a9495")
-	)
-	(wire
-		(pts
 			(xy 45.72 81.28) (xy 62.23 81.28)
 		)
 		(stroke
@@ -2215,6 +2227,16 @@
 	)
 	(wire
 		(pts
+			(xy 521.97 81.28) (xy 521.97 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b2af1e4-3cb2-4d2c-8991-9519e120636a")
+	)
+	(wire
+		(pts
 			(xy 363.22 45.72) (xy 379.73 45.72)
 		)
 		(stroke
@@ -2232,6 +2254,16 @@
 			(type default)
 		)
 		(uuid "6db0ff61-8df2-4bb5-b66d-ff327cd0ae15")
+	)
+	(wire
+		(pts
+			(xy 24.13 55.88) (xy 24.13 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "70be120c-867c-4db5-a889-074c7a1313da")
 	)
 	(wire
 		(pts
@@ -2272,6 +2304,16 @@
 			(type default)
 		)
 		(uuid "72d718d6-85dd-414f-a5a8-96dde90a574f")
+	)
+	(wire
+		(pts
+			(xy 165.1 55.88) (xy 165.1 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "731afd32-a219-4693-8a0c-bbe06c4bdc32")
 	)
 	(wire
 		(pts
@@ -2375,13 +2417,13 @@
 	)
 	(wire
 		(pts
-			(xy 17.78 73.66) (xy 17.78 38.1)
+			(xy 260.35 55.88) (xy 260.35 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7c0333ec-b639-4240-b691-44474be6b978")
+		(uuid "7c1eef49-0c08-45ae-95d0-390abee3f055")
 	)
 	(wire
 		(pts
@@ -2525,6 +2567,16 @@
 	)
 	(wire
 		(pts
+			(xy 196.85 55.88) (xy 196.85 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b6eca71-183b-4c79-b74f-0b9b9d7dbf25")
+	)
+	(wire
+		(pts
 			(xy 514.35 73.66) (xy 482.6 73.66)
 		)
 		(stroke
@@ -2545,6 +2597,16 @@
 	)
 	(wire
 		(pts
+			(xy 38.1 55.88) (xy 69.85 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9180961c-90b0-4e3a-b8b9-bfcefbd20db4")
+	)
+	(wire
+		(pts
 			(xy 323.85 38.1) (xy 355.6 38.1)
 		)
 		(stroke
@@ -2562,6 +2624,16 @@
 			(type default)
 		)
 		(uuid "953f6356-d4f4-455f-b878-997bab7cc034")
+	)
+	(wire
+		(pts
+			(xy 133.35 55.88) (xy 133.35 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95a113ad-b2b4-4411-891b-76a7c9922856")
 	)
 	(wire
 		(pts
@@ -2592,6 +2664,16 @@
 			(type default)
 		)
 		(uuid "98811fcd-ff8a-4081-a0f9-877a3fac5fd1")
+	)
+	(wire
+		(pts
+			(xy 419.1 55.88) (xy 419.1 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "991d9d2e-110a-4524-b894-69f57980fdb4")
 	)
 	(wire
 		(pts
@@ -2915,7 +2997,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 55.88) (xy 38.1 58.42)
+			(xy 38.1 73.66) (xy 38.1 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2935,7 +3017,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 55.88) (xy 69.85 58.42)
+			(xy 69.85 73.66) (xy 69.85 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2982,6 +3064,16 @@
 			(type default)
 		)
 		(uuid "b31b2e22-4b66-405d-b2ad-5dc799604e81")
+	)
+	(wire
+		(pts
+			(xy 17.78 109.22) (xy 17.78 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f58972-26a8-4563-b0ac-fb22669d90d9")
 	)
 	(wire
 		(pts
@@ -3105,7 +3197,7 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 55.88) (xy 355.6 58.42)
+			(xy 355.6 73.66) (xy 355.6 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3185,6 +3277,16 @@
 	)
 	(wire
 		(pts
+			(xy 521.97 116.84) (xy 521.97 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2b46eaa-5631-4ca5-9547-ec63b1f8c25a")
+	)
+	(wire
+		(pts
 			(xy 419.1 91.44) (xy 450.85 91.44)
 		)
 		(stroke
@@ -3255,7 +3357,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 55.88) (xy 196.85 58.42)
+			(xy 196.85 73.66) (xy 196.85 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3312,6 +3414,16 @@
 			(type default)
 		)
 		(uuid "d2dd1182-fc83-4f49-bd93-db643740e027")
+	)
+	(wire
+		(pts
+			(xy 323.85 55.88) (xy 323.85 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d55f894d-7d32-4ca7-b384-4801810abcc3")
 	)
 	(wire
 		(pts
@@ -3455,7 +3567,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 55.88) (xy 165.1 58.42)
+			(xy 165.1 73.66) (xy 165.1 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3535,13 +3647,13 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 91.44) (xy 24.13 127)
+			(xy 101.6 55.88) (xy 101.6 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e83808cc-8960-467e-ad12-47b1502fabee")
+		(uuid "e92c8a00-fe61-4aaf-9913-34d06dbc29b9")
 	)
 	(wire
 		(pts
@@ -3585,16 +3697,6 @@
 	)
 	(wire
 		(pts
-			(xy 521.97 81.28) (xy 521.97 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec762d3c-3f34-4a76-bd97-a0490c208095")
-	)
-	(wire
-		(pts
 			(xy 419.1 124.46) (xy 419.1 127)
 		)
 		(stroke
@@ -3612,6 +3714,16 @@
 			(type default)
 		)
 		(uuid "ee7d6741-79b1-46c3-b6db-3294fa0cd97b")
+	)
+	(wire
+		(pts
+			(xy 17.78 38.1) (xy 17.78 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef4a481c-087c-4699-8a12-d0ba6f6c7c69")
 	)
 	(wire
 		(pts
@@ -3695,13 +3807,13 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 55.88) (xy 69.85 55.88)
+			(xy 17.78 25.4) (xy 17.78 38.1)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f9ca3e51-50ce-49fc-892f-0672a3c85875")
+		(uuid "f89480c6-6cd6-4505-8893-d9739b4c3099")
 	)
 	(wire
 		(pts
@@ -3755,13 +3867,23 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 55.88) (xy 228.6 58.42)
+			(xy 228.6 73.66) (xy 228.6 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "fc7536d6-7ca6-44d8-80d0-577a29bc1fcf")
+	)
+	(wire
+		(pts
+			(xy 24.13 91.44) (xy 24.13 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc85f1b1-a9ed-4bc5-a972-01f8faf0239b")
 	)
 	(wire
 		(pts
@@ -3803,6 +3925,16 @@
 		)
 		(uuid "ff5c4737-b94d-4da4-a2ca-bdafeff5bedb")
 	)
+	(label "GND"
+		(at 24.13 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5c8794e1-0660-4f74-821c-0b7e7ee2817b")
+	)
 	(hierarchical_label "GND"
 		(shape output)
 		(at 24.13 25.4 90)
@@ -3837,7 +3969,7 @@
 		(uuid "a103405c-2df7-4fbf-a0d7-c75981350eab")
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 38.1 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -3846,7 +3978,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "005d711b-bb5a-4c77-ad44-1892d843bba6")
 		(property "Reference" "WS31"
 			(at 52.07 74.8598 0)
@@ -3858,7 +3989,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 52.07 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3868,8 +3999,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 39.37 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 38.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3877,11 +4008,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 40.64 90.805 0)
+			(at 38.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3889,10 +4019,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 38.1 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3925,7 +4054,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 260.35 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -3934,9 +4063,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "067f6055-cf2e-4a08-bec9-d1d292f92bac")
-		(property "Reference" "WS80"
+		(property "Reference" "WS87"
 			(at 274.32 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3946,7 +4074,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 274.32 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3956,8 +4084,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 259.08 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 260.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3965,11 +4093,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 257.81 127.635 0)
+			(at 260.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3977,10 +4104,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 260.35 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4006,14 +4132,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS80")
+					(reference "WS87")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 133.35 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -4022,9 +4148,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0ba2e938-5faf-4ba3-b818-bd63bc4138a7")
-		(property "Reference" "WS50"
+		(property "Reference" "WS59"
 			(at 147.32 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4034,7 +4159,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 147.32 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4044,8 +4169,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 132.08 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 133.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4053,11 +4178,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 130.81 92.075 0)
+			(at 133.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4065,10 +4189,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 133.35 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4094,14 +4217,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS50")
+					(reference "WS59")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 323.85 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -4110,9 +4233,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "0e70e40d-2441-42b8-a4b4-bac7113a46c1")
-		(property "Reference" "WS24"
+		(property "Reference" "WS21"
 			(at 337.82 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4122,7 +4244,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 337.82 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4132,8 +4254,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 322.58 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 323.85 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4141,11 +4263,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 321.31 56.515 0)
+			(at 323.85 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4153,10 +4274,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 323.85 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4182,14 +4302,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS24")
+					(reference "WS21")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 228.6 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -4198,7 +4318,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "132ae9e8-dab5-4ae4-aec6-1b8c675a72f0")
 		(property "Reference" "WS69"
 			(at 242.57 110.4198 0)
@@ -4210,7 +4329,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 242.57 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4220,8 +4339,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 229.87 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 228.6 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4229,11 +4348,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 231.14 126.365 0)
+			(at 228.6 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4241,10 +4359,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 228.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4277,7 +4394,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 69.85 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -4286,7 +4403,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1923eddb-4f29-4497-bcac-cdb1fe323004")
 		(property "Reference" "WS1"
 			(at 83.82 39.2998 0)
@@ -4298,7 +4414,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 83.82 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4308,8 +4424,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 71.12 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 69.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4317,11 +4433,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 72.39 55.245 0)
+			(at 69.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4329,10 +4444,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 69.85 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4365,7 +4479,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 38.1 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -4374,9 +4488,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "19c0d410-81f5-4e98-8c8f-7e248c7e8789")
-		(property "Reference" "WS47"
+		(property "Reference" "WS62"
 			(at 52.07 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4386,7 +4499,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 52.07 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4396,8 +4509,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 36.83 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 38.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4405,11 +4518,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 35.56 92.075 0)
+			(at 38.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4417,10 +4529,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 38.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4446,14 +4557,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS47")
+					(reference "WS62")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 165.1 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -4462,7 +4573,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1a75dbfc-9af0-433d-8abc-cd3df1b1b3f4")
 		(property "Reference" "WS35"
 			(at 179.07 74.8598 0)
@@ -4474,7 +4584,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 179.07 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4484,8 +4594,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 166.37 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 165.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4493,11 +4603,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 167.64 90.805 0)
+			(at 165.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4505,10 +4614,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 165.1 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4541,7 +4649,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 450.85 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -4550,7 +4658,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1ec556cd-a338-45a5-a633-88286f9c2477")
 		(property "Reference" "WS44"
 			(at 464.82 74.8598 0)
@@ -4562,7 +4669,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 464.82 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4572,8 +4679,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 452.12 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 450.85 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4581,11 +4688,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 453.39 90.805 0)
+			(at 450.85 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4593,10 +4699,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 450.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4629,7 +4734,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 355.6 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -4638,9 +4743,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "22ff937f-f437-4768-9652-5bbe17a7d6e6")
-		(property "Reference" "WS83"
+		(property "Reference" "WS84"
 			(at 369.57 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4650,7 +4754,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 369.57 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4660,8 +4764,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 354.33 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 355.6 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4669,11 +4773,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 353.06 127.635 0)
+			(at 355.6 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4681,10 +4784,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 355.6 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4710,14 +4812,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS83")
+					(reference "WS84")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 482.6 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -4726,9 +4828,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "26ae2130-af26-4389-8d8f-67c305450738")
-		(property "Reference" "WS29"
+		(property "Reference" "WS16"
 			(at 496.57 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4738,7 +4839,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 496.57 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4748,8 +4849,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 481.33 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 482.6 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4757,11 +4858,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 480.06 56.515 0)
+			(at 482.6 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4769,10 +4869,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 482.6 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4798,14 +4897,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS29")
+					(reference "WS16")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 450.85 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -4814,7 +4913,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "271006ae-2303-4496-8174-19753927cab1")
 		(property "Reference" "WS76"
 			(at 464.82 110.4198 0)
@@ -4826,7 +4924,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 464.82 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4836,8 +4934,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 452.12 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 450.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4845,11 +4943,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 453.39 126.365 0)
+			(at 450.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4857,10 +4954,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 450.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4893,7 +4989,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 260.35 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -4902,7 +4998,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "28770bc0-218c-4aa8-a3ab-c49697207cd1")
 		(property "Reference" "WS70"
 			(at 274.32 110.4198 0)
@@ -4914,7 +5009,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 274.32 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4924,8 +5019,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 261.62 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 260.35 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4933,11 +5028,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 262.89 126.365 0)
+			(at 260.35 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4945,10 +5039,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 260.35 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4981,7 +5074,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 419.1 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -4990,7 +5083,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2fbcf959-108b-4de2-8b1a-76e0038c2502")
 		(property "Reference" "WS75"
 			(at 433.07 110.4198 0)
@@ -5002,7 +5094,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 433.07 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5012,8 +5104,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 420.37 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 419.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5021,11 +5113,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 421.64 126.365 0)
+			(at 419.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5033,10 +5124,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 419.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5069,7 +5159,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 38.1 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -5078,7 +5168,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2fdb99ec-83c7-4dfe-9a98-e336cd60826f")
 		(property "Reference" "WS63"
 			(at 52.07 110.4198 0)
@@ -5090,7 +5179,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 52.07 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5100,8 +5189,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 39.37 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 38.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5109,11 +5198,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 40.64 126.365 0)
+			(at 38.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5121,10 +5209,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 38.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5157,7 +5244,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 419.1 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -5166,9 +5253,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "31b395b3-c6d0-4adf-b0d7-6f9eec4eb533")
-		(property "Reference" "WS59"
+		(property "Reference" "WS50"
 			(at 433.07 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5178,7 +5264,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 433.07 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5188,8 +5274,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 417.83 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 419.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5197,11 +5283,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 416.56 92.075 0)
+			(at 419.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5209,10 +5294,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 419.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5238,14 +5322,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS59")
+					(reference "WS50")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 323.85 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -5254,7 +5338,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "31f396ae-83af-426a-8be8-100d2b691d8b")
 		(property "Reference" "WS72"
 			(at 337.82 110.4198 0)
@@ -5266,7 +5349,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 337.82 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5276,8 +5359,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 325.12 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 323.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5285,11 +5368,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 326.39 126.365 0)
+			(at 323.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5297,10 +5379,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 323.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5333,7 +5414,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 101.6 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -5342,9 +5423,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "32571ad5-19b5-41a8-ab37-05398b702be2")
-		(property "Reference" "WS17"
+		(property "Reference" "WS28"
 			(at 115.57 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5354,7 +5434,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 115.57 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5364,8 +5444,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 100.33 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 101.6 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5373,11 +5453,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 99.06 56.515 0)
+			(at 101.6 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5385,10 +5464,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 101.6 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5414,14 +5492,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS17")
+					(reference "WS28")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 387.35 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -5430,9 +5508,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "37665562-60bc-4683-8a02-b95d2f78ac34")
-		(property "Reference" "WS26"
+		(property "Reference" "WS19"
 			(at 401.32 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5442,7 +5519,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 401.32 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5452,8 +5529,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 386.08 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 387.35 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5461,11 +5538,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 384.81 56.515 0)
+			(at 387.35 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5473,10 +5549,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 387.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5502,14 +5577,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS26")
+					(reference "WS19")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 482.6 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -5518,7 +5593,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3bbc19a8-12de-41a6-a779-0c643f691b17")
 		(property "Reference" "WS77"
 			(at 496.57 110.4198 0)
@@ -5530,7 +5604,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 496.57 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5540,8 +5614,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 483.87 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 482.6 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5549,11 +5623,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 485.14 126.365 0)
+			(at 482.6 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5561,10 +5634,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 482.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5597,7 +5669,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 260.35 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -5606,7 +5678,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3ef7f111-7942-4795-9b69-f7a1050ea19c")
 		(property "Reference" "WS38"
 			(at 274.32 74.8598 0)
@@ -5618,7 +5689,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 274.32 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5628,8 +5699,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 261.62 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 260.35 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5637,11 +5708,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 262.89 90.805 0)
+			(at 260.35 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5649,10 +5719,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 260.35 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5685,7 +5754,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 196.85 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -5694,9 +5763,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4280e525-3fb7-477f-b7e9-bc1597ae4265")
-		(property "Reference" "WS20"
+		(property "Reference" "WS25"
 			(at 210.82 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5706,7 +5774,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 210.82 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5716,8 +5784,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 195.58 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 196.85 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5725,11 +5793,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 194.31 56.515 0)
+			(at 196.85 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5737,10 +5804,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 196.85 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5766,14 +5832,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS20")
+					(reference "WS25")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 323.85 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -5782,7 +5848,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "459be475-c12d-41ea-8f06-55dff119c8eb")
 		(property "Reference" "WS9"
 			(at 337.82 39.2998 0)
@@ -5794,7 +5859,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 337.82 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5804,8 +5869,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 325.12 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 323.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5813,11 +5878,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 326.39 55.245 0)
+			(at 323.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5825,10 +5889,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 323.85 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5861,7 +5924,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 514.35 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -5870,7 +5933,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4d6fdf32-7236-404e-8354-707f045ac21f")
 		(property "Reference" "WS46"
 			(at 528.32 74.8598 0)
@@ -5882,7 +5944,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 528.32 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5892,8 +5954,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 515.62 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 514.35 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5901,11 +5963,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 516.89 90.805 0)
+			(at 514.35 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5913,10 +5974,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 514.35 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5949,7 +6009,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 292.1 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -5958,9 +6018,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "50a7ec28-d069-4651-bb47-5cca362b4ce3")
-		(property "Reference" "WS23"
+		(property "Reference" "WS22"
 			(at 306.07 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5970,7 +6029,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 306.07 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5980,8 +6039,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 290.83 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 292.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5989,11 +6048,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 289.56 56.515 0)
+			(at 292.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6001,10 +6059,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 292.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6030,14 +6087,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS23")
+					(reference "WS22")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 292.1 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -6046,7 +6103,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "511a34ee-b689-4f19-801e-49b8e35c3ea2")
 		(property "Reference" "WS71"
 			(at 306.07 110.4198 0)
@@ -6058,7 +6114,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 306.07 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6068,8 +6124,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 293.37 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 292.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6077,11 +6133,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 294.64 126.365 0)
+			(at 292.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6089,10 +6144,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 292.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6125,7 +6179,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 133.35 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -6134,7 +6188,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "51382feb-459f-4b49-be28-fbaa8ebf167d")
 		(property "Reference" "WS66"
 			(at 147.32 110.4198 0)
@@ -6146,7 +6199,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 147.32 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6156,8 +6209,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 134.62 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 133.35 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6165,11 +6218,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 135.89 126.365 0)
+			(at 133.35 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6177,10 +6229,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 133.35 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6213,7 +6264,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 228.6 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -6222,7 +6273,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "513d1a4a-3a36-44d9-9065-9d36022835ab")
 		(property "Reference" "WS6"
 			(at 242.57 39.2998 0)
@@ -6234,7 +6284,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 242.57 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,8 +6294,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 229.87 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 228.6 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6253,11 +6303,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 231.14 55.245 0)
+			(at 228.6 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6265,10 +6314,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 228.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6301,7 +6349,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 387.35 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -6310,7 +6358,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5150a5bb-3fe3-423c-a78f-b2da470d48af")
 		(property "Reference" "WS74"
 			(at 401.32 110.4198 0)
@@ -6322,7 +6369,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 401.32 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6332,8 +6379,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 388.62 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 387.35 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6341,11 +6388,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 389.89 126.365 0)
+			(at 387.35 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6353,10 +6399,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 387.35 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6389,7 +6434,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 69.85 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -6398,7 +6443,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "51ebfa01-841d-4886-8aa0-4fe7fca96e1c")
 		(property "Reference" "WS32"
 			(at 83.82 74.8598 0)
@@ -6410,7 +6454,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 83.82 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6420,8 +6464,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 71.12 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 69.85 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6429,11 +6473,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 72.39 90.805 0)
+			(at 69.85 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6441,10 +6484,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 69.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6477,7 +6519,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 101.6 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -6486,7 +6528,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "529439e9-683e-4576-9709-69ffa1ee07d4")
 		(property "Reference" "WS33"
 			(at 115.57 74.8598 0)
@@ -6498,7 +6539,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 115.57 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6508,8 +6549,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 102.87 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 101.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6517,11 +6558,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 104.14 90.805 0)
+			(at 101.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6529,10 +6569,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 101.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6565,7 +6604,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 133.35 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -6574,7 +6613,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5bb0ed46-da8c-429e-bf9b-ff24fc6e0309")
 		(property "Reference" "WS34"
 			(at 147.32 74.8598 0)
@@ -6586,7 +6624,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 147.32 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6596,8 +6634,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 134.62 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 133.35 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6605,11 +6643,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 135.89 90.805 0)
+			(at 133.35 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6617,10 +6654,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 133.35 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6653,7 +6689,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 419.1 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -6662,7 +6698,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5ee904ed-4223-4751-a8cc-ed622d22bd79")
 		(property "Reference" "WS43"
 			(at 433.07 74.8598 0)
@@ -6674,7 +6709,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 433.07 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6684,8 +6719,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 420.37 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 419.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6693,11 +6728,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 421.64 90.805 0)
+			(at 419.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6705,10 +6739,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 419.1 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6741,7 +6774,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 355.6 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -6750,7 +6783,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6074418c-0d67-4a5d-b16e-ecf1313e7069")
 		(property "Reference" "WS73"
 			(at 369.57 110.4198 0)
@@ -6762,7 +6794,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 369.57 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6772,8 +6804,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 356.87 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 355.6 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6781,11 +6813,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 358.14 126.365 0)
+			(at 355.6 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6793,10 +6824,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 355.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6829,7 +6859,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 69.85 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -6838,7 +6868,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6305ec1e-0e26-4599-a412-edc576e25c7c")
 		(property "Reference" "WS64"
 			(at 83.82 110.4198 0)
@@ -6850,7 +6879,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 83.82 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6860,8 +6889,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 71.12 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 69.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6869,11 +6898,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 72.39 126.365 0)
+			(at 69.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6881,10 +6909,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 69.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6917,7 +6944,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 387.35 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -6926,9 +6953,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "635243d1-dcb3-4902-a7aa-df3e044f1d8b")
-		(property "Reference" "WS58"
+		(property "Reference" "WS51"
 			(at 401.32 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6938,7 +6964,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 401.32 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6948,8 +6974,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 386.08 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 387.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6957,11 +6983,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 384.81 92.075 0)
+			(at 387.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6969,10 +6994,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 387.35 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6998,14 +7022,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS58")
+					(reference "WS51")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 323.85 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -7014,9 +7038,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "64a286a1-7c45-4dd6-b7a1-f081d9bc1be1")
-		(property "Reference" "WS56"
+		(property "Reference" "WS53"
 			(at 337.82 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7026,7 +7049,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 337.82 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7036,8 +7059,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 322.58 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 323.85 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7045,11 +7068,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 321.31 92.075 0)
+			(at 323.85 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7057,10 +7079,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 323.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7086,14 +7107,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS56")
+					(reference "WS53")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 69.85 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -7102,9 +7123,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "64fb23bc-d62f-43b1-8837-0a52bc9c87d5")
-		(property "Reference" "WS16"
+		(property "Reference" "WS29"
 			(at 83.82 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7114,7 +7134,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 83.82 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7124,8 +7144,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 68.58 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 69.85 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7133,11 +7153,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 67.31 56.515 0)
+			(at 69.85 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7145,10 +7164,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 69.85 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7174,14 +7192,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS16")
+					(reference "WS29")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 355.6 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -7190,7 +7208,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "674c1b38-d1a8-4ede-a013-ea31574b3f15")
 		(property "Reference" "WS10"
 			(at 369.57 39.2998 0)
@@ -7202,7 +7219,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 369.57 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7212,8 +7229,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 356.87 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 355.6 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7221,11 +7238,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 358.14 55.245 0)
+			(at 355.6 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7233,10 +7249,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 355.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7269,7 +7284,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 292.1 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -7278,7 +7293,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6bb01740-6d2c-45c8-8866-0cb915a9bbc8")
 		(property "Reference" "WS8"
 			(at 306.07 39.2998 0)
@@ -7290,7 +7304,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 306.07 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7300,8 +7314,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 293.37 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 292.1 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7309,11 +7323,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 294.64 55.245 0)
+			(at 292.1 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7321,10 +7334,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 292.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7357,7 +7369,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 292.1 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -7366,7 +7378,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "701778ac-051c-41ff-beef-706587f72e2f")
 		(property "Reference" "WS39"
 			(at 306.07 74.8598 0)
@@ -7378,7 +7389,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 306.07 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7388,8 +7399,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 293.37 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 292.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7397,11 +7408,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 294.64 90.805 0)
+			(at 292.1 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7409,10 +7419,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 292.1 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7445,7 +7454,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 228.6 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -7454,9 +7463,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "71045937-bdf1-4223-b401-5a3011d39eaa")
-		(property "Reference" "WS53"
+		(property "Reference" "WS56"
 			(at 242.57 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7466,7 +7474,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 242.57 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7476,8 +7484,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 227.33 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 228.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7485,11 +7493,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 226.06 92.075 0)
+			(at 228.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7497,10 +7504,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 228.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7526,14 +7532,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS53")
+					(reference "WS56")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 292.1 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -7542,9 +7548,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "72aaad90-6d5b-4373-8f7e-37474e038764")
-		(property "Reference" "WS81"
+		(property "Reference" "WS86"
 			(at 306.07 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7554,7 +7559,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 306.07 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7564,8 +7569,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 290.83 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 292.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7573,11 +7578,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 289.56 127.635 0)
+			(at 292.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7585,10 +7589,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 292.1 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7614,14 +7617,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS81")
+					(reference "WS86")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 450.85 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -7630,9 +7633,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "779f26bb-4463-466c-853c-2cc7c852addb")
-		(property "Reference" "WS28"
+		(property "Reference" "WS17"
 			(at 464.82 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7642,7 +7644,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 464.82 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7652,8 +7654,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 449.58 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 450.85 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7661,11 +7663,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 448.31 56.515 0)
+			(at 450.85 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7673,10 +7674,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 450.85 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7702,14 +7702,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS28")
+					(reference "WS17")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 165.1 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -7718,7 +7718,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7aa2742e-ed7c-4a89-867b-1bb20060c188")
 		(property "Reference" "WS4"
 			(at 179.07 39.2998 0)
@@ -7730,7 +7729,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 179.07 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7740,8 +7739,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 166.37 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 165.1 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7749,11 +7748,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 167.64 55.245 0)
+			(at 165.1 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7761,10 +7759,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 165.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7797,7 +7794,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 355.6 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -7806,7 +7803,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7cb5be1d-4761-43bb-b707-25ffa5c92207")
 		(property "Reference" "WS41"
 			(at 369.57 74.8598 0)
@@ -7818,7 +7814,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 369.57 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7828,8 +7824,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 356.87 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 355.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7837,11 +7833,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 358.14 90.805 0)
+			(at 355.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7849,10 +7844,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 355.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7885,7 +7879,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 450.85 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -7894,9 +7888,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "80a961ef-7658-4240-b01e-6efb8b5315f2")
-		(property "Reference" "WS86"
+		(property "Reference" "WS81"
 			(at 464.82 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7906,7 +7899,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 464.82 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7916,8 +7909,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 449.58 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 450.85 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7925,11 +7918,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 448.31 127.635 0)
+			(at 450.85 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7937,10 +7929,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 450.85 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7966,14 +7957,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS86")
+					(reference "WS81")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 387.35 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -7982,9 +7973,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "83a2cb1b-702e-4096-9399-29e32d831cb3")
-		(property "Reference" "WS84"
+		(property "Reference" "WS83"
 			(at 401.32 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7994,7 +7984,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 401.32 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8004,8 +7994,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 386.08 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 387.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8013,11 +8003,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 384.81 127.635 0)
+			(at 387.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8025,10 +8014,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 387.35 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8054,14 +8042,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS84")
+					(reference "WS83")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 450.85 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -8070,9 +8058,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "846e733e-d444-432f-9837-bba864a3331c")
-		(property "Reference" "WS60"
+		(property "Reference" "WS49"
 			(at 464.82 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8082,7 +8069,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 464.82 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8092,8 +8079,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 449.58 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 450.85 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8101,11 +8088,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 448.31 92.075 0)
+			(at 450.85 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8113,10 +8099,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 450.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8142,14 +8127,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS60")
+					(reference "WS49")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 419.1 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -8158,7 +8143,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "852f630f-cf7f-4efc-80c6-f5a22d11a5a6")
 		(property "Reference" "WS12"
 			(at 433.07 39.2998 0)
@@ -8170,7 +8154,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 433.07 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8180,8 +8164,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 420.37 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 419.1 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8189,11 +8173,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 421.64 55.245 0)
+			(at 419.1 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8201,10 +8184,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 419.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8237,7 +8219,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 482.6 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -8246,9 +8228,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8a60b4cc-a1e1-4d6c-9725-f185ad85de9b")
-		(property "Reference" "WS61"
+		(property "Reference" "WS48"
 			(at 496.57 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8258,7 +8239,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 496.57 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8268,8 +8249,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 481.33 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 482.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8277,11 +8258,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 480.06 92.075 0)
+			(at 482.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8289,10 +8269,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 482.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8318,14 +8297,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS61")
+					(reference "WS48")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 101.6 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -8334,7 +8313,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8cc4e0ec-b21a-48a8-9052-5767e71836f1")
 		(property "Reference" "WS2"
 			(at 115.57 39.2998 0)
@@ -8346,7 +8324,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 115.57 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8356,8 +8334,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 102.87 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 101.6 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8365,11 +8343,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 104.14 55.245 0)
+			(at 101.6 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8377,10 +8354,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 101.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8413,7 +8389,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 196.85 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -8422,7 +8398,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9124fc11-c86e-4007-aaba-3674c7f92296")
 		(property "Reference" "WS68"
 			(at 210.82 110.4198 0)
@@ -8434,7 +8409,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 210.82 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8444,8 +8419,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 198.12 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8453,11 +8428,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 199.39 126.365 0)
+			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8465,10 +8439,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8501,7 +8474,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 514.35 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -8510,9 +8483,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "92a575cc-9f6f-4c7b-86ba-74441fd512c0")
-		(property "Reference" "WS88"
+		(property "Reference" "WS79"
 			(at 528.32 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8522,7 +8494,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 528.32 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8532,8 +8504,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 513.08 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 514.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8541,11 +8513,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 511.81 127.635 0)
+			(at 514.35 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8553,10 +8524,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 514.35 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8582,14 +8552,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS88")
+					(reference "WS79")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 165.1 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -8598,7 +8568,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "97a473a7-89bb-4ac6-b682-d62c4f4ad38a")
 		(property "Reference" "WS67"
 			(at 179.07 110.4198 0)
@@ -8610,7 +8579,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 179.07 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8620,8 +8589,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 166.37 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 165.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8629,11 +8598,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 167.64 126.365 0)
+			(at 165.1 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8641,10 +8609,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 165.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8677,7 +8644,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 450.85 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -8686,7 +8653,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9ace1c03-e3cd-4419-9e3e-5fee066959f8")
 		(property "Reference" "WS13"
 			(at 464.82 39.2998 0)
@@ -8698,7 +8664,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 464.82 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8708,8 +8674,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 452.12 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 450.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8717,11 +8683,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 453.39 55.245 0)
+			(at 450.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8729,10 +8694,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 450.85 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8765,7 +8729,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 165.1 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -8774,9 +8738,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a0956e82-abd7-4055-a449-36b73599b1bb")
-		(property "Reference" "WS19"
+		(property "Reference" "WS26"
 			(at 179.07 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8786,7 +8749,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 179.07 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8796,8 +8759,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 163.83 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8805,11 +8768,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 162.56 56.515 0)
+			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8817,10 +8779,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8846,14 +8807,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS19")
+					(reference "WS26")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 228.6 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -8862,9 +8823,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a43c3df3-8824-4584-8d3a-6e694280a368")
-		(property "Reference" "WS21"
+		(property "Reference" "WS24"
 			(at 242.57 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8874,7 +8834,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 242.57 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8884,8 +8844,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 227.33 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 228.6 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8893,11 +8853,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 226.06 56.515 0)
+			(at 228.6 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8905,10 +8864,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 228.6 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8934,14 +8892,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS21")
+					(reference "WS24")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 69.85 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -8950,9 +8908,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a899d020-e134-4080-b478-9544cb1ed1b5")
-		(property "Reference" "WS48"
+		(property "Reference" "WS61"
 			(at 83.82 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8962,7 +8919,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 83.82 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8972,8 +8929,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 68.58 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 69.85 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8981,11 +8938,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 67.31 92.075 0)
+			(at 69.85 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8993,10 +8949,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 69.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9022,14 +8977,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS48")
+					(reference "WS61")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 133.35 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -9038,9 +8993,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a9c3019b-6695-4e66-842d-5d5b11d003ea")
-		(property "Reference" "WS18"
+		(property "Reference" "WS27"
 			(at 147.32 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9050,7 +9004,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 147.32 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9060,8 +9014,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 132.08 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 133.35 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9069,11 +9023,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 130.81 56.515 0)
+			(at 133.35 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9081,10 +9034,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 133.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9110,14 +9062,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS18")
+					(reference "WS27")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 355.6 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -9126,9 +9078,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ab88fd15-dc78-4ad0-bd3a-4dccc579747e")
-		(property "Reference" "WS57"
+		(property "Reference" "WS52"
 			(at 369.57 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9138,7 +9089,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 369.57 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9148,8 +9099,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 354.33 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 355.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9157,11 +9108,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 353.06 92.075 0)
+			(at 355.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9169,10 +9119,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 355.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9198,14 +9147,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS57")
+					(reference "WS52")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 419.1 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -9214,9 +9163,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ac79c198-cb73-4d48-bc32-4e53d73eb649")
-		(property "Reference" "WS85"
+		(property "Reference" "WS82"
 			(at 433.07 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9226,7 +9174,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 433.07 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9236,8 +9184,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 417.83 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 419.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9245,11 +9193,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 416.56 127.635 0)
+			(at 419.1 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9257,10 +9204,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 419.1 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9286,14 +9232,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS85")
+					(reference "WS82")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 514.35 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -9302,7 +9248,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "aca75739-ea0c-41b6-b3a0-4e76677aecde")
 		(property "Reference" "WS78"
 			(at 528.32 110.4198 0)
@@ -9314,7 +9259,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 528.32 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9324,8 +9269,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 515.62 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 514.35 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9333,11 +9278,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 516.89 126.365 0)
+			(at 514.35 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9345,10 +9289,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 514.35 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9381,7 +9324,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 196.85 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -9390,7 +9333,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b05c5e82-1c6f-4903-bf38-a51a2e07fd08")
 		(property "Reference" "WS5"
 			(at 210.82 39.2998 0)
@@ -9402,7 +9344,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 210.82 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9412,8 +9354,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 198.12 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 196.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9421,11 +9363,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 199.39 55.245 0)
+			(at 196.85 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9433,10 +9374,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 196.85 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9469,7 +9409,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 196.85 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -9478,9 +9418,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b190a4c3-d32e-40b1-94d5-3b16e637c12c")
-		(property "Reference" "WS52"
+		(property "Reference" "WS57"
 			(at 210.82 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9490,7 +9429,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 210.82 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9500,8 +9439,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 195.58 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 196.85 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9509,11 +9448,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 194.31 92.075 0)
+			(at 196.85 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9521,10 +9459,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 196.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9550,14 +9487,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS52")
+					(reference "WS57")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 292.1 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -9566,9 +9503,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b3ef1146-b030-41c9-a01c-bb573a4456b3")
-		(property "Reference" "WS55"
+		(property "Reference" "WS54"
 			(at 306.07 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9578,7 +9514,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 306.07 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9588,8 +9524,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 290.83 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 292.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9597,11 +9533,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 289.56 92.075 0)
+			(at 292.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9609,10 +9544,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 292.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9638,14 +9572,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS55")
+					(reference "WS54")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 38.1 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -9654,9 +9588,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b91dc53f-d5eb-4636-a305-d61f21ca3494")
-		(property "Reference" "WS15"
+		(property "Reference" "WS30"
 			(at 52.07 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9666,7 +9599,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 52.07 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9676,8 +9609,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 36.83 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 38.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9685,11 +9618,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 35.56 56.515 0)
+			(at 38.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9697,10 +9629,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 38.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9726,14 +9657,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS15")
+					(reference "WS30")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 482.6 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -9742,7 +9673,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bd592eab-051b-4a67-ac3a-a692e5d06155")
 		(property "Reference" "WS14"
 			(at 496.57 39.2998 0)
@@ -9754,7 +9684,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 496.57 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9764,8 +9694,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 483.87 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 482.6 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9773,11 +9703,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 485.14 55.245 0)
+			(at 482.6 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9785,10 +9714,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 482.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9821,7 +9749,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 387.35 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -9830,7 +9758,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "bf6118b1-b0cd-4841-b6a4-53851f7e8016")
 		(property "Reference" "WS11"
 			(at 401.32 39.2998 0)
@@ -9842,7 +9769,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 401.32 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9852,8 +9779,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 388.62 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9861,11 +9788,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 389.89 55.245 0)
+			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9873,10 +9799,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9909,7 +9834,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 133.35 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -9918,7 +9843,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c513f52a-2d7e-49df-8ae7-4be015ea2063")
 		(property "Reference" "WS3"
 			(at 147.32 39.2998 0)
@@ -9930,7 +9854,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 147.32 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9940,8 +9864,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 134.62 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 133.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9949,11 +9873,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 135.89 55.245 0)
+			(at 133.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9961,10 +9884,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 133.35 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9997,7 +9919,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 482.6 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -10006,9 +9928,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c677b3f2-2ea7-4f43-aa71-2f68b45e2275")
-		(property "Reference" "WS87"
+		(property "Reference" "WS80"
 			(at 496.57 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10018,7 +9939,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 496.57 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10028,8 +9949,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 481.33 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 482.6 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10037,11 +9958,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 480.06 127.635 0)
+			(at 482.6 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10049,10 +9969,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 482.6 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -10078,14 +9997,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS87")
+					(reference "WS80")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 514.35 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -10094,9 +10013,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cd1c60a1-ac7d-4a8f-9150-a681287f1a63")
-		(property "Reference" "WS62"
+		(property "Reference" "WS47"
 			(at 528.32 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10106,7 +10024,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 528.32 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10116,8 +10034,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 513.08 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 514.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10125,11 +10043,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 511.81 92.075 0)
+			(at 514.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10137,10 +10054,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 514.35 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10166,14 +10082,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS62")
+					(reference "WS47")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 101.6 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -10182,7 +10098,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d01794f2-2120-40a3-ab6c-b871f601c8ed")
 		(property "Reference" "WS65"
 			(at 115.57 110.4198 0)
@@ -10194,7 +10109,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 115.57 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10204,8 +10119,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 102.87 124.46 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 101.6 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10213,11 +10128,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 104.14 126.365 0)
+			(at 101.6 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10225,10 +10139,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 101.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -10261,7 +10174,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 482.6 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -10270,7 +10183,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d417b99e-ea5a-4c2a-9792-225bbed02afb")
 		(property "Reference" "WS45"
 			(at 496.57 74.8598 0)
@@ -10282,7 +10194,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 496.57 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10292,8 +10204,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 483.87 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 482.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10301,11 +10213,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 485.14 90.805 0)
+			(at 482.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10313,10 +10224,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 482.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10349,7 +10259,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 419.1 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -10358,9 +10268,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d44d247b-955c-48c4-835a-be1ce0947691")
-		(property "Reference" "WS27"
+		(property "Reference" "WS18"
 			(at 433.07 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10370,7 +10279,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 433.07 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10380,8 +10289,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 417.83 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 419.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10389,11 +10298,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 416.56 56.515 0)
+			(at 419.1 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10401,10 +10309,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 419.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10430,14 +10337,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS27")
+					(reference "WS18")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 196.85 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -10446,7 +10353,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d90321f6-b4c2-4daa-99ba-f15f3dc47e06")
 		(property "Reference" "WS36"
 			(at 210.82 74.8598 0)
@@ -10458,7 +10364,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 210.82 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10468,8 +10374,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 198.12 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 196.85 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10477,11 +10383,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 199.39 90.805 0)
+			(at 196.85 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10489,10 +10394,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 196.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10525,7 +10429,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 260.35 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -10534,9 +10438,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dbbe5a23-3e1a-44ff-9115-8a2cabfad783")
-		(property "Reference" "WS54"
+		(property "Reference" "WS55"
 			(at 274.32 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10546,7 +10449,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 274.32 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10556,8 +10459,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 259.08 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 260.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10565,11 +10468,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 257.81 92.075 0)
+			(at 260.35 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10577,10 +10479,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 260.35 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10606,14 +10507,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS54")
+					(reference "WS55")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 101.6 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -10622,9 +10523,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dc65a5db-a4f5-42c8-916f-3cc52a1ecfd1")
-		(property "Reference" "WS49"
+		(property "Reference" "WS60"
 			(at 115.57 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10634,7 +10534,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 115.57 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10644,8 +10544,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 100.33 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 101.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10653,11 +10553,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 99.06 92.075 0)
+			(at 101.6 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10665,10 +10564,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 101.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10694,14 +10592,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS49")
+					(reference "WS60")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 165.1 101.6 180)
 		(unit 1)
 		(body_style 1)
@@ -10710,9 +10608,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "dd4831bf-06cc-4241-b6a7-560c1db3d2d4")
-		(property "Reference" "WS51"
+		(property "Reference" "WS58"
 			(at 179.07 96.1546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10722,7 +10619,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 179.07 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10732,8 +10629,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 163.83 93.98 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 165.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10741,11 +10638,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 162.56 92.075 0)
+			(at 165.1 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10753,10 +10649,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 165.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10782,14 +10677,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS51")
+					(reference "WS58")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 323.85 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -10798,7 +10693,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e3147d70-3b95-4ec8-8f11-2b3eb595aba3")
 		(property "Reference" "WS40"
 			(at 337.82 74.8598 0)
@@ -10810,7 +10704,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 337.82 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10820,8 +10714,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 325.12 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 323.85 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10829,11 +10723,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 326.39 90.805 0)
+			(at 323.85 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10841,10 +10734,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 323.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10877,7 +10769,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 228.6 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -10886,7 +10778,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e3cdb5d5-b2f1-499e-97c1-415db500d82d")
 		(property "Reference" "WS37"
 			(at 242.57 74.8598 0)
@@ -10898,7 +10789,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 242.57 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10908,8 +10799,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 229.87 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 228.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10917,11 +10808,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 231.14 90.805 0)
+			(at 228.6 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10929,10 +10819,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 228.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10965,7 +10854,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 228.6 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -10974,9 +10863,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ea84d7ac-2547-473a-9c9e-50c6de84e522")
-		(property "Reference" "WS79"
+		(property "Reference" "WS88"
 			(at 242.57 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10986,7 +10874,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 242.57 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10996,8 +10884,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 227.33 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 228.6 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11005,11 +10893,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 226.06 127.635 0)
+			(at 228.6 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11017,10 +10904,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 228.6 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -11046,14 +10932,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS79")
+					(reference "WS88")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 355.6 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -11062,9 +10948,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ef9c8a8c-05ae-4961-9138-8f8c7cfe0b8b")
-		(property "Reference" "WS25"
+		(property "Reference" "WS20"
 			(at 369.57 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11074,7 +10959,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 369.57 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11084,8 +10969,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 354.33 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 355.6 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11093,11 +10978,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 353.06 56.515 0)
+			(at 355.6 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11105,10 +10989,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 355.6 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11134,14 +11017,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS25")
+					(reference "WS20")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 260.35 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -11150,9 +11033,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "efbb8015-e83c-4ea9-a81b-dbfb99d8683d")
-		(property "Reference" "WS22"
+		(property "Reference" "WS23"
 			(at 274.32 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11162,7 +11044,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 274.32 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11172,8 +11054,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 259.08 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 260.35 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11181,11 +11063,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 257.81 56.515 0)
+			(at 260.35 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11193,10 +11074,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 260.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11222,14 +11102,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS22")
+					(reference "WS23")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 387.35 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -11238,7 +11118,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f30ee18e-e491-4687-9f5c-719fdc5529be")
 		(property "Reference" "WS42"
 			(at 401.32 74.8598 0)
@@ -11250,7 +11129,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 401.32 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11260,8 +11139,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 388.62 88.9 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 387.35 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11269,11 +11148,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 389.89 90.805 0)
+			(at 387.35 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11281,10 +11159,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 387.35 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11317,7 +11194,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 260.35 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -11326,7 +11203,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f45f4dab-e8a3-4eb5-9926-c6af3290e0bf")
 		(property "Reference" "WS7"
 			(at 274.32 39.2998 0)
@@ -11338,7 +11214,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 274.32 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11348,8 +11224,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
-			(at 261.62 53.34 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 260.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11357,11 +11233,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 262.89 55.245 0)
+			(at 260.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11369,10 +11244,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 260.35 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -11405,7 +11279,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 514.35 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -11414,9 +11288,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f4d2bf48-f6ee-4272-a12a-2fecf3672a81")
-		(property "Reference" "WS30"
+		(property "Reference" "WS15"
 			(at 528.32 60.5946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11426,7 +11299,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 528.32 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11436,8 +11309,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 513.08 58.42 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 514.35 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11445,11 +11318,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 511.81 56.515 0)
+			(at 514.35 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11457,10 +11329,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 514.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11486,14 +11357,14 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS30")
+					(reference "WS15")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B-2020")
+		(lib_id "PCM_marbastlib-mx:MX_SK6812MINI-E")
 		(at 323.85 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -11502,9 +11373,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f94ea7d7-3a8f-4235-b7cb-5c45c24398d0")
-		(property "Reference" "WS82"
+		(property "Reference" "WS85"
 			(at 337.82 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11514,7 +11384,7 @@
 				)
 			)
 		)
-		(property "Value" "WS2812B-2020"
+		(property "Value" "SK6812MINI-E"
 			(at 337.82 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11524,8 +11394,8 @@
 				)
 			)
 		)
-		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
-			(at 322.58 129.54 0)
+		(property "Footprint" "LED_SMD:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+			(at 323.85 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11533,11 +11403,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 321.31 127.635 0)
+			(at 323.85 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11545,10 +11414,9 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+		(property "Description" "Reverse mount adressable LED (WS2812 protocol)"
 			(at 323.85 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -11574,7 +11442,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS82")
+					(reference "WS85")
 					(unit 1)
 				)
 			)
