@@ -296,12 +296,6 @@
 		(uuid "0a84e365-e74c-466d-ad70-66f46bf545ce")
 	)
 	(junction
-		(at 101.6 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0b05e8ff-4b8d-412a-90d5-db04cf2c0ad2")
-	)
-	(junction
 		(at 69.85 127)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -440,12 +434,6 @@
 		(uuid "44a675a1-0709-4791-ba52-208f7c93d98c")
 	)
 	(junction
-		(at 69.85 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "45ae98a1-f598-4472-8c3e-2d37605ed51c")
-	)
-	(junction
 		(at 260.35 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -468,12 +456,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "53fb1f5c-0fa7-4e37-924a-244859a027fc")
-	)
-	(junction
-		(at 196.85 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "587f5c0d-6372-4302-adfd-5bd06c84d602")
 	)
 	(junction
 		(at 38.1 73.66)
@@ -582,12 +564,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a637ba1-b5cf-40ca-8e17-c9a6488f995d")
-	)
-	(junction
-		(at 38.1 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a65493f-f3c3-4f63-b150-3459061d60fe")
 	)
 	(junction
 		(at 260.35 73.66)
@@ -714,12 +690,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ad43d946-ea57-4c2e-8d84-93944fd75310")
-	)
-	(junction
-		(at 24.13 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ae582b96-1624-4c25-b164-7b8f424fc5f7")
 	)
 	(junction
 		(at 133.35 91.44)
@@ -854,6 +824,12 @@
 		(uuid "dbc9c615-3da5-467f-9dcb-d06315843e5d")
 	)
 	(junction
+		(at 228.6 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df6a6f82-41e1-4ba4-b4de-a4a64d4c4244")
+	)
+	(junction
 		(at 482.6 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -878,12 +854,6 @@
 		(uuid "e2f79040-0f18-42ab-b213-65789adceaa1")
 	)
 	(junction
-		(at 165.1 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e4312410-d90b-4303-a2cc-a37d2fb48d2a")
-	)
-	(junction
 		(at 419.1 55.88)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -894,12 +864,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e92719e4-abf5-4f6a-bb0c-4d7251593581")
-	)
-	(junction
-		(at 228.6 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e97ff0f2-bd1f-458e-8188-056be9209658")
 	)
 	(junction
 		(at 292.1 91.44)
@@ -924,12 +888,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7c0c3b5-336b-4229-b906-0b83b03a0e27")
-	)
-	(junction
-		(at 133.35 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f9c8a805-e016-4922-b1cf-5df68494b738")
 	)
 	(junction
 		(at 69.85 109.22)
@@ -1044,16 +1002,6 @@
 			(type default)
 		)
 		(uuid "03fe2835-bceb-42b7-83de-a8f0a29e4604")
-	)
-	(wire
-		(pts
-			(xy 220.98 137.16) (xy 204.47 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "053c8119-145a-4aaf-b546-e5430ba9669b")
 	)
 	(wire
 		(pts
@@ -1197,7 +1145,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 144.78) (xy 228.6 144.78)
+			(xy 17.78 144.78) (xy 228.6 144.78)
 		)
 		(stroke
 			(width 0)
@@ -1224,16 +1172,6 @@
 			(type default)
 		)
 		(uuid "0f987941-c9ca-4a8d-ba84-9f4bca5f766a")
-	)
-	(wire
-		(pts
-			(xy 165.1 144.78) (xy 133.35 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1226a415-4b0b-40ba-a377-defe88884d79")
 	)
 	(wire
 		(pts
@@ -1264,16 +1202,6 @@
 			(type default)
 		)
 		(uuid "12c39c52-3fd4-46a0-96da-b5a8501db03b")
-	)
-	(wire
-		(pts
-			(xy 133.35 127) (xy 133.35 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "137d3022-3dd2-41af-a1f6-9fd34970fdf1")
 	)
 	(wire
 		(pts
@@ -1607,16 +1535,6 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 144.78) (xy 196.85 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c770551-1589-486e-9c7b-c2800d6d8932")
-	)
-	(wire
-		(pts
 			(xy 133.35 109.22) (xy 165.1 109.22)
 		)
 		(stroke
@@ -1654,16 +1572,6 @@
 			(type default)
 		)
 		(uuid "2ea7d760-12a9-4531-bd2c-4a0dfe62836a")
-	)
-	(wire
-		(pts
-			(xy 196.85 144.78) (xy 165.1 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2eb73b9b-67b8-442b-922e-936899389a22")
 	)
 	(wire
 		(pts
@@ -1907,16 +1815,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 137.16) (xy 77.47 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43fa3d5c-d5cb-4c60-b7d5-6771bf33af8e")
-	)
-	(wire
-		(pts
 			(xy 77.47 81.28) (xy 93.98 81.28)
 		)
 		(stroke
@@ -1924,16 +1822,6 @@
 			(type default)
 		)
 		(uuid "44b37190-5046-43f0-8bb3-2976c3a546ee")
-	)
-	(wire
-		(pts
-			(xy 24.13 137.16) (xy 24.13 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44b47d6c-a977-427d-982f-7e46f7fd554e")
 	)
 	(wire
 		(pts
@@ -1957,16 +1845,6 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 127) (xy 196.85 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4801c1d2-5ee7-48e3-b81f-6542b4322b79")
-	)
-	(wire
-		(pts
 			(xy 355.6 55.88) (xy 387.35 55.88)
 		)
 		(stroke
@@ -1974,16 +1852,6 @@
 			(type default)
 		)
 		(uuid "481dd48f-3ea6-4c44-b0c0-1a3753e033c8")
-	)
-	(wire
-		(pts
-			(xy 69.85 127) (xy 69.85 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49035467-8b52-4aa2-9179-acb836c2ad5f")
 	)
 	(wire
 		(pts
@@ -2044,16 +1912,6 @@
 			(type default)
 		)
 		(uuid "4db2bbba-432e-4e22-b419-9fba2e08733a")
-	)
-	(wire
-		(pts
-			(xy 101.6 127) (xy 101.6 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4dd26ac5-827c-4ba5-8b6f-7b189220fb07")
 	)
 	(wire
 		(pts
@@ -2397,16 +2255,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 137.16) (xy 45.72 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7255d92d-6763-4996-bb04-439a67c50ca1")
-	)
-	(wire
-		(pts
 			(xy 323.85 88.9) (xy 323.85 91.44)
 		)
 		(stroke
@@ -2437,16 +2285,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 127) (xy 38.1 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73db4901-810a-4853-a546-deabbc6240b4")
-	)
-	(wire
-		(pts
 			(xy 292.1 127) (xy 323.85 127)
 		)
 		(stroke
@@ -2464,16 +2302,6 @@
 			(type default)
 		)
 		(uuid "764e378b-183f-4e27-a0af-0a49d301aa2a")
-	)
-	(wire
-		(pts
-			(xy 189.23 137.16) (xy 172.72 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77e7c547-d1c2-4343-b54b-5250e6e41173")
 	)
 	(wire
 		(pts
@@ -2687,6 +2515,16 @@
 	)
 	(wire
 		(pts
+			(xy 228.6 127) (xy 228.6 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b120c4a-ade9-4cad-896b-a54350fff0a8")
+	)
+	(wire
+		(pts
 			(xy 514.35 73.66) (xy 482.6 73.66)
 		)
 		(stroke
@@ -2827,16 +2665,6 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 127) (xy 165.1 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9def0587-e990-441d-8c39-998d62818ca4")
-	)
-	(wire
-		(pts
 			(xy 165.1 91.44) (xy 196.85 91.44)
 		)
 		(stroke
@@ -2854,16 +2682,6 @@
 			(type default)
 		)
 		(uuid "9ef10d61-fb0c-4db5-a342-7d232f352563")
-	)
-	(wire
-		(pts
-			(xy 252.73 137.16) (xy 236.22 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a07798c0-ce6a-41c7-bf3d-b32137fff9bc")
 	)
 	(wire
 		(pts
@@ -3057,16 +2875,6 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 144.78) (xy 101.6 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acfb30e1-854f-4675-b3a9-3c6edd1f3707")
-	)
-	(wire
-		(pts
 			(xy 387.35 73.66) (xy 355.6 73.66)
 		)
 		(stroke
@@ -3097,13 +2905,13 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 137.16) (xy 24.13 137.16)
+			(xy 228.6 144.78) (xy 260.35 144.78)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "afaf3df9-2786-443e-883e-b66f58125688")
+		(uuid "afeee968-ef4d-4ea7-afc5-70f69744a374")
 	)
 	(wire
 		(pts
@@ -3174,16 +2982,6 @@
 			(type default)
 		)
 		(uuid "b31b2e22-4b66-405d-b2ad-5dc799604e81")
-	)
-	(wire
-		(pts
-			(xy 101.6 144.78) (xy 69.85 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b47d1d95-fa1f-4894-bc3b-4410088a00a8")
 	)
 	(wire
 		(pts
@@ -3437,6 +3235,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 137.16) (xy 252.73 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc1d027b-63fb-4bdc-b427-241aca2c46cb")
+	)
+	(wire
+		(pts
 			(xy 204.47 45.72) (xy 220.98 45.72)
 		)
 		(stroke
@@ -3597,16 +3405,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 53.34) (xy 38.1 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9cced41-fdd5-4ce2-9dfd-435d7795b89a")
-	)
-	(wire
-		(pts
 			(xy 101.6 124.46) (xy 101.6 127)
 		)
 		(stroke
@@ -3684,16 +3482,6 @@
 			(type default)
 		)
 		(uuid "df0e37f3-181f-4254-b73e-9e55f91826fa")
-	)
-	(wire
-		(pts
-			(xy 228.6 127) (xy 228.6 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df5107de-20ac-48e2-81cd-6e4dd5ccd085")
 	)
 	(wire
 		(pts
@@ -3787,16 +3575,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 137.16) (xy 140.97 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eb09a8bc-8d6f-4c90-b074-41db7ee928f5")
-	)
-	(wire
-		(pts
 			(xy 267.97 45.72) (xy 284.48 45.72)
 		)
 		(stroke
@@ -3847,16 +3625,6 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 137.16) (xy 109.22 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1322f2b-939f-4768-b3b4-0e0d15081856")
-	)
-	(wire
-		(pts
 			(xy 474.98 137.16) (xy 458.47 137.16)
 		)
 		(stroke
@@ -3864,16 +3632,6 @@
 			(type default)
 		)
 		(uuid "f231ea53-ae56-4b7d-82bb-173814b2f47c")
-	)
-	(wire
-		(pts
-			(xy 17.78 144.78) (xy 38.1 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2a76d8a-3863-4efd-a863-082d581cbcee")
 	)
 	(wire
 		(pts
@@ -4017,16 +3775,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 144.78) (xy 38.1 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fd9787e5-2ff5-4fd3-b4d5-cbca37e3f259")
-	)
-	(wire
-		(pts
 			(xy 260.35 109.22) (xy 228.6 109.22)
 		)
 		(stroke
@@ -4120,7 +3868,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 39.37 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4188,7 +3936,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "067f6055-cf2e-4a08-bec9-d1d292f92bac")
-		(property "Reference" "WS86"
+		(property "Reference" "WS80"
 			(at 274.32 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4208,7 +3956,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 259.08 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4258,7 +4006,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS86")
+					(reference "WS80")
 					(unit 1)
 				)
 			)
@@ -4296,7 +4044,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 132.08 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4384,7 +4132,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 322.58 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4442,94 +4190,6 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B-2020")
-		(at 165.1 137.16 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0ef21a32-5436-471a-8918-4c51a8d12fe8")
-		(property "Reference" "WS83"
-			(at 179.07 131.7146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B-2020"
-			(at 179.07 134.2546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-			(at 163.83 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 162.56 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-			(at 165.1 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e0b8251d-f6e5-46c9-988c-957514b7d71b")
-		)
-		(pin "1"
-			(uuid "6bd93fd1-6556-492c-8b9b-ca46b0229184")
-		)
-		(pin "4"
-			(uuid "976b7121-275f-4f49-bf15-057580fce61c")
-		)
-		(pin "3"
-			(uuid "29979f50-df62-4f96-866b-546fb323b32a")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS83")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B-2020")
 		(at 228.6 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -4560,7 +4220,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 229.87 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -4648,7 +4308,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 71.12 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -4736,7 +4396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 36.83 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -4824,7 +4484,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 166.37 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4912,7 +4572,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 452.12 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -4980,7 +4640,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22ff937f-f437-4768-9652-5bbe17a7d6e6")
-		(property "Reference" "WS89"
+		(property "Reference" "WS83"
 			(at 369.57 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5000,7 +4660,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 354.33 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5050,7 +4710,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS89")
+					(reference "WS83")
 					(unit 1)
 				)
 			)
@@ -5088,7 +4748,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 481.33 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5176,7 +4836,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 452.12 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5264,7 +4924,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 261.62 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5352,7 +5012,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 420.37 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5440,7 +5100,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 39.37 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5528,7 +5188,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 417.83 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -5616,7 +5276,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 325.12 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5704,7 +5364,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 100.33 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5792,7 +5452,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 386.08 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -5880,7 +5540,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 483.87 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5968,7 +5628,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 261.62 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6056,7 +5716,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 195.58 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6144,7 +5804,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 325.12 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6202,94 +5862,6 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B-2020")
-		(at 38.1 137.16 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "47085769-a4cb-4c9e-8167-7bdb641c0df3")
-		(property "Reference" "WS79"
-			(at 52.07 131.7146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B-2020"
-			(at 52.07 134.2546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-			(at 36.83 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 35.56 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-			(at 38.1 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a9a0988b-4da2-4a0e-84d5-23cdde9e9b20")
-		)
-		(pin "1"
-			(uuid "be5904a7-ef15-4779-8b3e-41add01b0e4b")
-		)
-		(pin "4"
-			(uuid "f76e0878-5fbe-4384-9f67-633714a5479c")
-		)
-		(pin "3"
-			(uuid "c7b9d87d-f176-46af-8361-2206379866dc")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS79")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B-2020")
 		(at 514.35 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -6320,7 +5892,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 515.62 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6408,7 +5980,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 290.83 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -6496,7 +6068,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 293.37 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6584,7 +6156,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 134.62 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6672,7 +6244,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 229.87 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6760,7 +6332,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 388.62 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6848,7 +6420,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 71.12 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6936,7 +6508,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 102.87 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6994,94 +6566,6 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B-2020")
-		(at 228.6 137.16 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5a417dd7-c2a6-40cc-8541-58ef816a818a")
-		(property "Reference" "WS85"
-			(at 242.57 131.7146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B-2020"
-			(at 242.57 134.2546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-			(at 227.33 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 226.06 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-			(at 228.6 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ca299ccb-afa9-458c-9f9c-32100a61f01c")
-		)
-		(pin "1"
-			(uuid "c39a5aa0-437a-485d-8353-8678950281f2")
-		)
-		(pin "4"
-			(uuid "9b15cbf8-be6f-4366-9ad0-3906d26aa4b0")
-		)
-		(pin "3"
-			(uuid "26c326fb-3cf8-43ef-b6c5-39549beda173")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS85")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B-2020")
 		(at 133.35 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -7112,7 +6596,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 134.62 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7170,94 +6654,6 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B-2020")
-		(at 196.85 137.16 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5d59e566-7fb3-4958-b40e-7fa73e8daf98")
-		(property "Reference" "WS84"
-			(at 210.82 131.7146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B-2020"
-			(at 210.82 134.2546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-			(at 195.58 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 194.31 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-			(at 196.85 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a7782b09-b581-40e1-81b5-aae9b7594b94")
-		)
-		(pin "1"
-			(uuid "57f30fbd-2185-42f4-bcad-9928286cbb21")
-		)
-		(pin "4"
-			(uuid "e57498cd-46fc-4500-b6ba-24dddeb033c1")
-		)
-		(pin "3"
-			(uuid "574da2ea-4e24-49cc-a613-58d2d3cdee31")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS84")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B-2020")
 		(at 419.1 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -7288,7 +6684,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 420.37 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -7376,7 +6772,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 356.87 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7464,7 +6860,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 71.12 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -7552,7 +6948,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 386.08 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -7640,7 +7036,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 322.58 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -7728,7 +7124,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 68.58 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -7816,7 +7212,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 356.87 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7904,7 +7300,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 293.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -7962,94 +7358,6 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B-2020")
-		(at 69.85 137.16 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6bfe52fe-a7d0-44ab-ac32-412f78766cd4")
-		(property "Reference" "WS80"
-			(at 83.82 131.7146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B-2020"
-			(at 83.82 134.2546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-			(at 68.58 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 67.31 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-			(at 69.85 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9b6b101e-2e51-41ab-9a63-e1796b4aaf70")
-		)
-		(pin "1"
-			(uuid "646d3794-1ae3-419e-bfd5-a22f068c62a8")
-		)
-		(pin "4"
-			(uuid "a2222d7d-9700-4ebf-9690-2bef8120dbe4")
-		)
-		(pin "3"
-			(uuid "cbe7a12a-4c71-4c4f-9c4e-40834eb629be")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS80")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B-2020")
 		(at 292.1 81.28 0)
 		(unit 1)
 		(body_style 1)
@@ -8080,7 +7388,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 293.37 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8168,7 +7476,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 227.33 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8226,94 +7534,6 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B-2020")
-		(at 133.35 137.16 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "71838f85-1864-4f15-b416-bda4dbe41e50")
-		(property "Reference" "WS82"
-			(at 147.32 131.7146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B-2020"
-			(at 147.32 134.2546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-			(at 132.08 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 130.81 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-			(at 133.35 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "469c1b51-dae7-49d2-ada1-ef289262487b")
-		)
-		(pin "1"
-			(uuid "641ea8be-6762-4e90-a8fd-9c840409f0b4")
-		)
-		(pin "4"
-			(uuid "d0f3103b-d75e-4b0f-8734-d40eae15544a")
-		)
-		(pin "3"
-			(uuid "d0bf8ec7-33fb-4cf5-b971-188030ab2594")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS82")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B-2020")
 		(at 292.1 137.16 180)
 		(unit 1)
 		(body_style 1)
@@ -8324,7 +7544,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72aaad90-6d5b-4373-8f7e-37474e038764")
-		(property "Reference" "WS87"
+		(property "Reference" "WS81"
 			(at 306.07 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8344,7 +7564,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 290.83 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8394,7 +7614,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS87")
+					(reference "WS81")
 					(unit 1)
 				)
 			)
@@ -8432,7 +7652,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 449.58 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8520,7 +7740,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 166.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -8608,7 +7828,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 356.87 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -8676,7 +7896,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80a961ef-7658-4240-b01e-6efb8b5315f2")
-		(property "Reference" "WS92"
+		(property "Reference" "WS86"
 			(at 464.82 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8696,7 +7916,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 449.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8746,7 +7966,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS92")
+					(reference "WS86")
 					(unit 1)
 				)
 			)
@@ -8764,7 +7984,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "83a2cb1b-702e-4096-9399-29e32d831cb3")
-		(property "Reference" "WS90"
+		(property "Reference" "WS84"
 			(at 401.32 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8784,7 +8004,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 386.08 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8834,7 +8054,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS90")
+					(reference "WS84")
 					(unit 1)
 				)
 			)
@@ -8872,7 +8092,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 449.58 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8960,7 +8180,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 420.37 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9048,7 +8268,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 481.33 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9136,7 +8356,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 102.87 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9224,7 +8444,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 198.12 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9292,7 +8512,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "92a575cc-9f6f-4c7b-86ba-74441fd512c0")
-		(property "Reference" "WS94"
+		(property "Reference" "WS88"
 			(at 528.32 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9312,7 +8532,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 513.08 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -9362,7 +8582,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS94")
+					(reference "WS88")
 					(unit 1)
 				)
 			)
@@ -9400,7 +8620,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 166.37 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9488,7 +8708,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 452.12 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -9576,7 +8796,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 163.83 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9664,7 +8884,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 227.33 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9752,7 +8972,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 68.58 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9840,7 +9060,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 132.08 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9928,7 +9148,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 354.33 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -9996,7 +9216,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ac79c198-cb73-4d48-bc32-4e53d73eb649")
-		(property "Reference" "WS91"
+		(property "Reference" "WS85"
 			(at 433.07 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10016,7 +9236,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 417.83 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10066,7 +9286,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS91")
+					(reference "WS85")
 					(unit 1)
 				)
 			)
@@ -10104,7 +9324,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 515.62 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -10192,7 +9412,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 198.12 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10280,7 +9500,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 195.58 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10368,7 +9588,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 290.83 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -10456,7 +9676,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 36.83 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -10544,7 +9764,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 483.87 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10632,7 +9852,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 388.62 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10690,94 +9910,6 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B-2020")
-		(at 101.6 137.16 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c1cf5e0e-6f82-4ce4-b18c-55c05aafb3bd")
-		(property "Reference" "WS81"
-			(at 115.57 131.7146 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "WS2812B-2020"
-			(at 115.57 134.2546 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-			(at 100.33 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 99.06 127.635 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-			(at 101.6 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "eaf9b7dc-44dd-4260-a693-b8c18827fed2")
-		)
-		(pin "1"
-			(uuid "fac511de-b487-4bc2-ab27-143a6ab66512")
-		)
-		(pin "4"
-			(uuid "6f0cdb56-2daa-4399-abe0-2fcadac1eaed")
-		)
-		(pin "3"
-			(uuid "f9882894-49bd-4c81-ae2b-ed0e83ce984a")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS81")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B-2020")
 		(at 133.35 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -10808,7 +9940,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 134.62 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10876,7 +10008,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c677b3f2-2ea7-4f43-aa71-2f68b45e2275")
-		(property "Reference" "WS93"
+		(property "Reference" "WS87"
 			(at 496.57 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10896,7 +10028,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 481.33 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -10946,7 +10078,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS93")
+					(reference "WS87")
 					(unit 1)
 				)
 			)
@@ -10984,7 +10116,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 513.08 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -11072,7 +10204,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 102.87 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11160,7 +10292,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 483.87 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11248,7 +10380,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 417.83 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -11336,7 +10468,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 198.12 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11424,7 +10556,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 259.08 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -11512,7 +10644,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 100.33 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -11600,7 +10732,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 163.83 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -11688,7 +10820,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 325.12 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11776,7 +10908,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 229.87 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11834,6 +10966,94 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B-2020")
+		(at 228.6 137.16 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea84d7ac-2547-473a-9c9e-50c6de84e522")
+		(property "Reference" "WS79"
+			(at 242.57 131.7146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B-2020"
+			(at 242.57 134.2546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
+			(at 227.33 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(at 226.06 127.635 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 228.6 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6033fec0-7100-41e6-97cb-82361d915643")
+		)
+		(pin "1"
+			(uuid "79dcab30-2c74-403b-9030-17d8f947a170")
+		)
+		(pin "4"
+			(uuid "b86d5d8e-dde5-457c-b1fd-5364200342c0")
+		)
+		(pin "3"
+			(uuid "db496c1f-0673-4ac8-bf44-394aa6c77d2b")
+		)
+		(instances
+			(project "FirstKeyboard"
+				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
+					(reference "WS79")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B-2020")
 		(at 355.6 66.04 180)
 		(unit 1)
 		(body_style 1)
@@ -11864,7 +11084,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 354.33 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -11952,7 +11172,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 259.08 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12040,7 +11260,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 388.62 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12128,7 +11348,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020-ROT"
 			(at 261.62 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -12216,7 +11436,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 513.08 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -12284,7 +11504,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f94ea7d7-3a8f-4235-b7cb-5c45c24398d0")
-		(property "Reference" "WS88"
+		(property "Reference" "WS82"
 			(at 337.82 131.7146 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12304,7 +11524,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+		(property "Footprint" "PCM_marbastlib-xp-mx:LED_MX_WS2812_2020"
 			(at 322.58 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -12354,7 +11574,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/046844c6-dbc3-42b2-a039-453b469bcada"
-					(reference "WS88")
+					(reference "WS82")
 					(unit 1)
 				)
 			)

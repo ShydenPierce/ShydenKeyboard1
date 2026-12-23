@@ -263,7 +263,20 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_not_connected|2743200|1219200|fd68e4bf-6945-4df4-ae7a-c4eb27e75345|00000000-0000-0000-0000-000000000000|/f7709bfd-093f-416d-8a63-f46ab020b765|/f7709bfd-093f-416d-8a63-f46ab020b765|",
+        ""
+      ],
+      [
+        "pin_not_connected|2743200|1346200|90b27451-c89a-4234-9506-f7c723a59b71|00000000-0000-0000-0000-000000000000|/f7709bfd-093f-416d-8a63-f46ab020b765|/f7709bfd-093f-416d-8a63-f46ab020b765|",
+        ""
+      ],
+      [
+        "pin_not_connected|2743200|1473200|76215546-ff12-47c4-8018-4458ce4e60d1|00000000-0000-0000-0000-000000000000|/f7709bfd-093f-416d-8a63-f46ab020b765|/f7709bfd-093f-416d-8a63-f46ab020b765|",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -689,7 +702,7 @@
         "uuid": "f7709bfd-093f-416d-8a63-f46ab020b765"
       }
     ],
-    "used_designators": "#PWR1,D1-174,H1-19,LED2-12,MX1-174,S1-8,SW1-90,U1-2,WS1-96",
+    "used_designators": "#PWR1-2,D1-174,ECD1,H1-19,LED2-12,MX1-174,S1-8,SW1-90,U1-2,WS1-96,YD\\-RP1,YD\\-RPPico1",
     "variants": []
   },
   "sheets": [

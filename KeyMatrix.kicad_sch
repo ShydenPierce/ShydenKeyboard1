@@ -4945,196 +4945,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "D_Small_33"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at -1.27 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "D_Small"
-				(at -3.81 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Diode, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Small_33_0_1"
-				(polyline
-					(pts
-						(xy -0.762 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -1.016) (xy -0.762 1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Small_33_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.778)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.778)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "D_Small_34"
 			(pin_numbers
 				(hide yes)
@@ -11936,196 +11746,6 @@
 				)
 			)
 			(symbol "D_Small_66_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 1.778)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 1.778)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "D_Small_67"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at -1.27 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "D_Small"
-				(at -3.81 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Diode, small symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_Small_67_0_1"
-				(polyline
-					(pts
-						(xy -0.762 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.762 -1.016) (xy -0.762 1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.016) (xy -0.762 0) (xy 0.762 1.016) (xy 0.762 -1.016)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_Small_67_1_1"
 				(pin passive line
 					(at -2.54 0 0)
 					(length 1.778)
@@ -21342,194 +20962,6 @@
 				)
 			)
 			(symbol "MX_SW_HS_CPG151101S11_30_0_1"
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -1.524 1.524) (xy -1.524 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -1.1684 1.1684)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 2.54) (xy 2.54 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 1.016) (xy 2.032 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.143 -1.1938)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.524 -1.524) (xy 2.54 -2.54) (xy 2.54 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 2.54 0)
-					(length 0)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -2.54 180)
-					(length 0)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "MX_SW_HS_CPG151101S11_31"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "MX"
-				(at 3.048 1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "MX_SW_HS"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MX_SW_HS_CPG151101S11_31_0_1"
 				(polyline
 					(pts
 						(xy -2.54 2.54) (xy -1.524 1.524) (xy -1.524 1.524)
@@ -31603,194 +31035,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "MX_SW_HS_CPG151101S11_80"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "MX"
-				(at 3.048 1.016 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "MX_SW_HS"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "switch normally-open pushbutton push-button"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MX_SW_HS_CPG151101S11_80_0_1"
-				(polyline
-					(pts
-						(xy -2.54 2.54) (xy -1.524 1.524) (xy -1.524 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center -1.1684 1.1684)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 2.54) (xy 2.54 -0.508)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 1.016) (xy 2.032 2.032)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.143 -1.1938)
-					(radius 0.508)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.524 -1.524) (xy 2.54 -2.54) (xy 2.54 -2.54) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at -2.54 2.54 0)
-					(length 0)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -2.54 180)
-					(length 0)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "MX_SW_HS_CPG151101S11_81"
 			(pin_numbers
 				(hide yes)
@@ -33521,6 +32765,12 @@
 		(uuid "12b5ed19-1e4e-4abc-b174-528639efdad8")
 	)
 	(junction
+		(at 36.83 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "139ed03f-98c8-409a-aeb1-3e36c8d39055")
+	)
+	(junction
 		(at 74.93 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33605,6 +32855,12 @@
 		(uuid "2a55480b-b9ef-48a2-be93-9783cf082e98")
 	)
 	(junction
+		(at 31.75 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2abdb845-3236-4060-8fb5-af4cdf1490e5")
+	)
+	(junction
 		(at 227.33 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -33615,12 +32871,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c4dbdec-5390-4d88-8c72-ebe9efe5176d")
-	)
-	(junction
-		(at 55.88 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2cb787c9-9ba0-4502-ae5b-aa2276df54ba")
 	)
 	(junction
 		(at 265.43 156.21)
@@ -33815,16 +33065,16 @@
 		(uuid "638f59da-1406-40f4-8608-107a40ae638e")
 	)
 	(junction
-		(at 55.88 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "64b759be-39d1-4d64-a8d2-68201f49b838")
-	)
-	(junction
 		(at 265.43 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6685bf52-c559-4992-a506-8ec42f9846db")
+	)
+	(junction
+		(at 31.75 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6abe584a-a152-474f-a958-a980ac73f35c")
 	)
 	(junction
 		(at 88.9 66.04)
@@ -34133,16 +33383,16 @@
 		(uuid "b6904a1b-6aac-45e3-9ec3-b9d754aaac14")
 	)
 	(junction
+		(at 50.8 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7109cd0-8a1d-42d0-926b-cf1efc2d4698")
+	)
+	(junction
 		(at 227.33 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b9b40529-9805-4b5b-8321-7637043d906d")
-	)
-	(junction
-		(at 50.8 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "bb036d16-d990-4f1e-9e63-c493e0ac8a44")
 	)
 	(junction
 		(at 260.35 146.05)
@@ -34173,6 +33423,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c04b32a6-9142-4911-aa6c-99ecccd815a1")
+	)
+	(junction
+		(at 36.83 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2e58e0a-d90c-4510-917d-8a1ae1a754af")
 	)
 	(junction
 		(at 279.4 146.05)
@@ -34241,12 +33497,6 @@
 		(uuid "cc5e47e0-cbf8-4e3b-9cde-4f0eb0c4cc8a")
 	)
 	(junction
-		(at 50.8 127)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ccb0c36f-b81d-4f99-a485-3959371677d0")
-	)
-	(junction
 		(at 113.03 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -34269,6 +33519,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3d41b3b-0338-4e8f-a0c3-f3596663fd4e")
+	)
+	(junction
+		(at 31.75 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d67c533c-a032-42bc-8bb6-03721962158c")
 	)
 	(junction
 		(at 222.25 88.9)
@@ -34355,12 +33611,6 @@
 		(uuid "eb5958c3-db43-4adf-aa71-f54d8a8f7521")
 	)
 	(junction
-		(at 50.8 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ed9790a5-ec02-4659-b805-9f758222f183")
-	)
-	(junction
 		(at 88.9 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -34403,6 +33653,12 @@
 		(uuid "f8eef041-b300-40eb-8d48-54b2b3731a31")
 	)
 	(junction
+		(at 36.83 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f93629e8-58cc-41f9-a411-937805cf8da1")
+	)
+	(junction
 		(at 69.85 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -34419,6 +33675,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd59a65e-2265-43bf-923f-713cab34f00b")
+	)
+	(wire
+		(pts
+			(xy 31.75 146.05) (xy 31.75 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00cb1b83-a150-4ddc-913c-7c6b50fc0c47")
 	)
 	(wire
 		(pts
@@ -34642,17 +33908,7 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 88.9) (xy 50.8 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1b24dcd3-76f6-492b-9761-8ab6c1ce812b")
-	)
-	(wire
-		(pts
-			(xy 38.1 175.26) (xy 55.88 175.26)
+			(xy 21.59 175.26) (xy 36.83 175.26)
 		)
 		(stroke
 			(width 0)
@@ -34669,6 +33925,16 @@
 			(type default)
 		)
 		(uuid "1d2c81d8-c263-493c-afef-41d4abe54d2a")
+	)
+	(wire
+		(pts
+			(xy 31.75 127) (xy 31.75 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ef5128c-8ef5-43db-92e6-6f54f5093ac0")
 	)
 	(wire
 		(pts
@@ -34822,16 +34088,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 118.11) (xy 74.93 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39481510-9ff1-4c6e-bd51-6dcacddcfe9e")
-	)
-	(wire
-		(pts
 			(xy 279.4 127) (xy 279.4 146.05)
 		)
 		(stroke
@@ -34962,7 +34218,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 99.06) (xy 55.88 99.06)
+			(xy 21.59 99.06) (xy 74.93 99.06)
 		)
 		(stroke
 			(width 0)
@@ -34972,7 +34228,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 76.2) (xy 74.93 76.2)
+			(xy 21.59 76.2) (xy 74.93 76.2)
 		)
 		(stroke
 			(width 0)
@@ -35069,6 +34325,16 @@
 			(type default)
 		)
 		(uuid "5ac756a2-09ea-43ea-8293-a642d361ec7d")
+	)
+	(wire
+		(pts
+			(xy 36.83 156.21) (xy 55.88 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b29b6fe-5580-4b11-9dc0-837e6e7bf086")
 	)
 	(wire
 		(pts
@@ -35202,6 +34468,16 @@
 	)
 	(wire
 		(pts
+			(xy 31.75 50.8) (xy 50.8 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e58c8ba-6230-453a-a4bf-c9a09e22a666")
+	)
+	(wire
+		(pts
 			(xy 184.15 146.05) (xy 184.15 165.1)
 		)
 		(stroke
@@ -35292,7 +34568,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 156.21) (xy 55.88 156.21)
+			(xy 21.59 156.21) (xy 36.83 156.21)
 		)
 		(stroke
 			(width 0)
@@ -35329,6 +34605,16 @@
 			(type default)
 		)
 		(uuid "7f9425fd-642d-421c-9b05-57e693ea0651")
+	)
+	(wire
+		(pts
+			(xy 31.75 165.1) (xy 50.8 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fe5b973-e022-4e75-ae2a-fa51fb044399")
 	)
 	(wire
 		(pts
@@ -35482,7 +34768,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 137.16) (xy 55.88 137.16)
+			(xy 21.59 137.16) (xy 36.83 137.16)
 		)
 		(stroke
 			(width 0)
@@ -35492,7 +34778,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 118.11) (xy 55.88 118.11)
+			(xy 21.59 118.11) (xy 74.93 118.11)
 		)
 		(stroke
 			(width 0)
@@ -35922,16 +35208,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 107.95) (xy 50.8 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c3aee110-bd8b-44ba-8f0f-9e891321cbed")
-	)
-	(wire
-		(pts
 			(xy 323.85 152.4) (xy 323.85 171.45)
 		)
 		(stroke
@@ -36012,6 +35288,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 175.26) (xy 55.88 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1f571ec-e401-4900-a9a8-ec89092619ea")
+	)
+	(wire
+		(pts
 			(xy 151.13 156.21) (xy 170.18 156.21)
 		)
 		(stroke
@@ -36059,6 +35345,16 @@
 			(type default)
 		)
 		(uuid "d8b8d56f-6a8d-416d-ae38-85533d3b02cf")
+	)
+	(wire
+		(pts
+			(xy 31.75 127) (xy 31.75 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db57fe52-9f84-4959-b41c-6981bb9c819c")
 	)
 	(wire
 		(pts
@@ -36162,6 +35458,16 @@
 	)
 	(wire
 		(pts
+			(xy 36.83 137.16) (xy 55.88 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4bc7ba3-e410-44eb-bbb3-34f0fc0d0a78")
+	)
+	(wire
+		(pts
 			(xy 88.9 107.95) (xy 88.9 127)
 		)
 		(stroke
@@ -36252,16 +35558,6 @@
 	)
 	(wire
 		(pts
-			(xy 50.8 50.8) (xy 50.8 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eff0e726-5bda-4f4d-8975-adccbb26a13b")
-	)
-	(wire
-		(pts
 			(xy 260.35 88.9) (xy 260.35 107.95)
 		)
 		(stroke
@@ -36289,16 +35585,6 @@
 			(type default)
 		)
 		(uuid "f5c852a2-62f4-4b18-a993-a00d175149cd")
-	)
-	(wire
-		(pts
-			(xy 55.88 99.06) (xy 74.93 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb6a2f9c-04f1-492b-8a53-146345080b28")
 	)
 	(hierarchical_label "DT"
 		(shape input)
@@ -36346,7 +35632,7 @@
 	)
 	(hierarchical_label "Row2"
 		(shape output)
-		(at 38.1 118.11 180)
+		(at 21.59 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36445,7 +35731,7 @@
 	)
 	(hierarchical_label "Row3"
 		(shape output)
-		(at 38.1 137.16 180)
+		(at 21.59 137.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36478,7 +35764,7 @@
 	)
 	(hierarchical_label "Row5"
 		(shape output)
-		(at 38.1 175.26 180)
+		(at 21.59 175.26 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36489,7 +35775,7 @@
 	)
 	(hierarchical_label "Row0"
 		(shape output)
-		(at 38.1 76.2 180)
+		(at 21.59 76.2 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36511,7 +35797,7 @@
 	)
 	(hierarchical_label "Row1"
 		(shape output)
-		(at 38.1 99.06 180)
+		(at 21.59 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36533,7 +35819,7 @@
 	)
 	(hierarchical_label "Row4"
 		(shape output)
-		(at 38.1 156.21 180)
+		(at 21.59 156.21 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -36588,7 +35874,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "000e594d-0655-4ef1-8c76-6ba979b1c44a")
-		(property "Reference" "D24"
+		(property "Reference" "D22"
 			(at 210.82 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36674,7 +35960,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D24")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -36693,7 +35979,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00f2dcc0-8d5b-458e-bb9c-6679ebcec577")
-		(property "Reference" "MX45"
+		(property "Reference" "MX43"
 			(at 320.04 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36755,7 +36041,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX45")
+					(reference "MX43")
 					(unit 1)
 				)
 			)
@@ -36855,7 +36141,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "02fd9953-c94d-4300-a09e-250e41da34a4")
-		(property "Reference" "D42"
+		(property "Reference" "D39"
 			(at 248.92 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36941,7 +36227,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D42")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -36960,7 +36246,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "047723b2-7d20-464c-9e14-889a7e57c24a")
-		(property "Reference" "D17"
+		(property "Reference" "D15"
 			(at 77.47 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37046,7 +36332,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D17")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -37145,7 +36431,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09c39c80-6f4e-42d2-ba54-62841a7daeb3")
-		(property "Reference" "D35"
+		(property "Reference" "D32"
 			(at 115.57 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37231,7 +36517,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D35")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -37617,7 +36903,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "113e0219-4b73-4950-8af8-c7d327371221")
-		(property "Reference" "MX49"
+		(property "Reference" "MX48"
 			(at 91.44 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37679,7 +36965,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX49")
+					(reference "MX48")
 					(unit 1)
 				)
 			)
@@ -37698,7 +36984,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1162123c-20db-442b-849e-a589fa8b01fc")
-		(property "Reference" "D38"
+		(property "Reference" "D35"
 			(at 172.72 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37784,7 +37070,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D38")
+					(reference "D35")
 					(unit 1)
 				)
 			)
@@ -38110,6 +37396,111 @@
 		)
 	)
 	(symbol
+		(lib_name "D_Small_49")
+		(lib_id "Device:D_Small")
+		(at 36.83 153.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17ae2936-9f7b-427b-8525-c23e5500f702")
+		(property "Reference" "D61"
+			(at 39.37 152.3999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D_Small"
+			(at 39.37 154.9399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 36.83 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 153.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 36.83 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 36.83 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 36.83 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8d5a4adf-6362-4cd8-96c8-f33f648b3cc3")
+		)
+		(pin "1"
+			(uuid "43aa0075-0d84-4897-a423-5907f8ee1502")
+		)
+		(instances
+			(project "FirstKeyboard"
+				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
+					(reference "D61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "MX_SW_HS_CPG151101S11_7")
 		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
 		(at 167.64 68.58 0)
@@ -38203,7 +37594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a11cb07-b4e9-4aee-a484-45ba38100613")
-		(property "Reference" "MX82"
+		(property "Reference" "MX83"
 			(at 243.84 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38265,7 +37656,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX82")
+					(reference "MX83")
 					(unit 1)
 				)
 			)
@@ -38284,7 +37675,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1af5b8b4-30e2-414a-8fd9-f0dfcc30f925")
-		(property "Reference" "D62"
+		(property "Reference" "D60"
 			(at 350.52 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38370,7 +37761,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D62")
+					(reference "D60")
 					(unit 1)
 				)
 			)
@@ -38470,7 +37861,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1bfbff63-7457-4c16-b4ec-8f508fdfd03c")
-		(property "Reference" "D18"
+		(property "Reference" "D16"
 			(at 96.52 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38556,7 +37947,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D18")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -38575,7 +37966,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c2ef6bb-5880-4864-a260-921dca4765d0")
-		(property "Reference" "MX52"
+		(property "Reference" "MX51"
 			(at 148.59 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38637,7 +38028,88 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX52")
+					(reference "MX51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "MX_SW_HS_CPG151101S11_18")
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 34.29 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cceafaa-98ba-426d-84dc-7e8c33fc2cc4")
+		(property "Reference" "MX61"
+			(at 34.29 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 34.29 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 34.29 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 34.29 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "84b690df-f46b-4ae0-8432-9927ab0e3639")
+		)
+		(pin "1"
+			(uuid "8ea4fece-4f3e-4a76-8486-d73e48469967")
+		)
+		(instances
+			(project "FirstKeyboard"
+				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
+					(reference "MX61")
 					(unit 1)
 				)
 			)
@@ -38656,7 +38128,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ee7abbb-2fd6-4cdc-a1ce-fca22398f878")
-		(property "Reference" "MX60"
+		(property "Reference" "MX59"
 			(at 300.99 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38718,7 +38190,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX60")
+					(reference "MX59")
 					(unit 1)
 				)
 			)
@@ -38818,7 +38290,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "26c209c1-8335-45a0-826f-cc28c7bc9830")
-		(property "Reference" "MX38"
+		(property "Reference" "MX36"
 			(at 186.69 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38880,7 +38352,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX38")
+					(reference "MX36")
 					(unit 1)
 				)
 			)
@@ -38899,7 +38371,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "27a780ae-2959-46f7-b652-b83e2983b4af")
-		(property "Reference" "MX51"
+		(property "Reference" "MX50"
 			(at 129.54 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38961,7 +38433,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX51")
+					(reference "MX50")
 					(unit 1)
 				)
 			)
@@ -38980,7 +38452,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2967ac58-50c7-4474-b02f-abd7bc079157")
-		(property "Reference" "MX17"
+		(property "Reference" "MX16"
 			(at 91.44 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39042,88 +38514,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "MX_SW_HS_CPG151101S11_80")
-		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
-		(at 53.34 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "29e5a57f-4886-4689-af9c-87a0c7b5d81c")
-		(property "Reference" "MX15"
-			(at 53.34 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_HS"
-			(at 53.34 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
-			(at 53.34 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
-			(at 53.34 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9bafd779-d4af-47c2-8ad0-1e1cf5971554")
-		)
-		(pin "1"
-			(uuid "24fbfcae-7a3e-4cef-b89e-0a0e559ce3dc")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX15")
+					(reference "MX16")
 					(unit 1)
 				)
 			)
@@ -39142,7 +38533,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a14d7a4-5211-4667-b7b9-e308188e4a2a")
-		(property "Reference" "D36"
+		(property "Reference" "D33"
 			(at 134.62 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39228,7 +38619,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D36")
+					(reference "D33")
 					(unit 1)
 				)
 			)
@@ -39247,7 +38638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2d295adf-b7fb-4896-99a8-680ebc3dc009")
-		(property "Reference" "D47"
+		(property "Reference" "D44"
 			(at 350.52 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39333,7 +38724,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D47")
+					(reference "D44")
 					(unit 1)
 				)
 			)
@@ -39562,7 +38953,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "32f91262-c271-4fc3-8728-4284d768c2f0")
-		(property "Reference" "D59"
+		(property "Reference" "D57"
 			(at 267.97 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39648,7 +39039,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D59")
+					(reference "D57")
 					(unit 1)
 				)
 			)
@@ -39748,7 +39139,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36514d3f-40c7-490c-b533-73142f25a15a")
-		(property "Reference" "D50"
+		(property "Reference" "D48"
 			(at 96.52 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39834,7 +39225,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D50")
+					(reference "D48")
 					(unit 1)
 				)
 			)
@@ -39853,7 +39244,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37e64b30-3afe-48fa-b600-8188a56bc82d")
-		(property "Reference" "MX16"
+		(property "Reference" "MX15"
 			(at 72.39 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39915,7 +39306,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX16")
+					(reference "MX15")
 					(unit 1)
 				)
 			)
@@ -39934,7 +39325,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39ea9abe-c05c-42f1-9ebc-26bb725b1cb1")
-		(property "Reference" "MX80"
+		(property "Reference" "MX81"
 			(at 110.49 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39996,7 +39387,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX80")
+					(reference "MX81")
 					(unit 1)
 				)
 			)
@@ -40015,7 +39406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3ab9e455-4bbe-42bd-b862-b0704ce462a5")
-		(property "Reference" "MX19"
+		(property "Reference" "MX18"
 			(at 129.54 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40077,7 +39468,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX19")
+					(reference "MX18")
 					(unit 1)
 				)
 			)
@@ -40201,7 +39592,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3b9bf02c-b0b4-4090-ad75-2d66aed91476")
-		(property "Reference" "D74"
+		(property "Reference" "D73"
 			(at 267.97 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40287,7 +39678,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D74")
+					(reference "D73")
 					(unit 1)
 				)
 			)
@@ -40306,7 +39697,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3bc1108e-90db-4a3d-95a3-65fae3bbcaaa")
-		(property "Reference" "D43"
+		(property "Reference" "D40"
 			(at 267.97 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40392,7 +39783,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D43")
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -40411,7 +39802,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3bd474fa-22f8-4629-92c2-f091f8db8666")
-		(property "Reference" "D56"
+		(property "Reference" "D54"
 			(at 210.82 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40497,7 +39888,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D56")
+					(reference "D54")
 					(unit 1)
 				)
 			)
@@ -40516,7 +39907,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "449f56b1-3541-4466-819b-2460be73f618")
-		(property "Reference" "D22"
+		(property "Reference" "D20"
 			(at 172.72 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40602,7 +39993,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D22")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -40621,7 +40012,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "45e6922f-765f-4d15-a6bb-4b24fbf4bab8")
-		(property "Reference" "MX58"
+		(property "Reference" "MX57"
 			(at 262.89 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40683,7 +40074,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX58")
+					(reference "MX57")
 					(unit 1)
 				)
 			)
@@ -40702,7 +40093,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46084414-9834-4cec-ba7c-351deec93a8e")
-		(property "Reference" "MX78"
+		(property "Reference" "MX79"
 			(at 72.39 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40764,7 +40155,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX78")
+					(reference "MX79")
 					(unit 1)
 				)
 			)
@@ -40783,7 +40174,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "468c687a-1942-4ea4-a001-126a29be5514")
-		(property "Reference" "MX59"
+		(property "Reference" "MX58"
 			(at 281.94 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40845,7 +40236,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX59")
+					(reference "MX58")
 					(unit 1)
 				)
 			)
@@ -41107,7 +40498,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4ee904ab-fb97-4119-9bd9-666766341ec9")
-		(property "Reference" "MX46"
+		(property "Reference" "MX44"
 			(at 345.44 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41169,7 +40560,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX46")
+					(reference "MX44")
 					(unit 1)
 				)
 			)
@@ -41188,7 +40579,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "50816352-04f5-43be-b6b7-a1dee52bef8d")
-		(property "Reference" "D71"
+		(property "Reference" "D70"
 			(at 210.82 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41274,7 +40665,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D71")
+					(reference "D70")
 					(unit 1)
 				)
 			)
@@ -41293,7 +40684,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52b37bc7-6678-418a-949d-93454c88d8e4")
-		(property "Reference" "MX32"
+		(property "Reference" "MX30"
 			(at 72.39 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41355,7 +40746,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX32")
+					(reference "MX30")
 					(unit 1)
 				)
 			)
@@ -41374,7 +40765,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5399b732-16f6-42cd-afe8-60421e1c3db3")
-		(property "Reference" "MX18"
+		(property "Reference" "MX17"
 			(at 110.49 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41436,7 +40827,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX18")
+					(reference "MX17")
 					(unit 1)
 				)
 			)
@@ -41798,7 +41189,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5a6e7301-168b-4c06-aa64-e2a3736b294c")
-		(property "Reference" "MX20"
+		(property "Reference" "MX19"
 			(at 148.59 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41860,7 +41251,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX20")
+					(reference "MX19")
 					(unit 1)
 				)
 			)
@@ -41960,7 +41351,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b06f7bf-e50d-47b3-bdf5-d6ed07a83755")
-		(property "Reference" "D33"
+		(property "Reference" "D30"
 			(at 77.47 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42046,7 +41437,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D33")
+					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -42065,7 +41456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d614c2e-e1a1-41b1-88eb-cfe50633256c")
-		(property "Reference" "D20"
+		(property "Reference" "D18"
 			(at 134.62 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42151,7 +41542,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D20")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -42170,7 +41561,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ef05704-95b5-41c3-b391-cd9d042e5e70")
-		(property "Reference" "MX47"
+		(property "Reference" "MX46"
 			(at 53.34 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42232,7 +41623,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX47")
+					(reference "MX46")
 					(unit 1)
 				)
 			)
@@ -42251,7 +41642,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6067388e-88c4-4918-a3b0-7bb21ea2b8e1")
-		(property "Reference" "D58"
+		(property "Reference" "D56"
 			(at 248.92 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42337,112 +41728,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "D_Small_33")
-		(lib_id "Device:D_Small")
-		(at 55.88 115.57 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "60d0e519-e1f7-4662-a38e-898536726cdf")
-		(property "Reference" "D32"
-			(at 58.42 114.2999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D_Small"
-			(at 58.42 116.8399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 115.57 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode, small symbol"
-			(at 55.88 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 55.88 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 55.88 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "ab3b666d-b40e-46cf-bd8c-58d29fc3724a")
-		)
-		(pin "1"
-			(uuid "5802c2aa-14a7-4147-a9d2-7e668adf1752")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D32")
+					(reference "D56")
 					(unit 1)
 				)
 			)
@@ -42542,7 +41828,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "642e071b-56c5-4121-8293-f11ea5695c3b")
-		(property "Reference" "D29"
+		(property "Reference" "D27"
 			(at 306.07 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42628,7 +41914,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D29")
+					(reference "D27")
 					(unit 1)
 				)
 			)
@@ -42647,7 +41933,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "64776402-eae2-4d77-9def-38b2d7f68e37")
-		(property "Reference" "D15"
+		(property "Reference" "ECD1"
 			(at 341.63 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42733,7 +42019,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D15")
+					(reference "ECD1")
 					(unit 1)
 				)
 			)
@@ -42833,7 +42119,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6601d6d2-a47b-46ac-8ecb-949ee1f5fc16")
-		(property "Reference" "MX37"
+		(property "Reference" "MX35"
 			(at 167.64 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42895,7 +42181,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX37")
+					(reference "MX35")
 					(unit 1)
 				)
 			)
@@ -42914,7 +42200,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67bf91ae-8214-4623-80ae-85f2fa2fe7d8")
-		(property "Reference" "D30"
+		(property "Reference" "D28"
 			(at 325.12 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43000,7 +42286,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D30")
+					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -43019,7 +42305,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c8be2a8-28bf-4a15-9dfd-b7b0f850df3f")
-		(property "Reference" "D60"
+		(property "Reference" "D58"
 			(at 287.02 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43105,7 +42391,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D60")
+					(reference "D58")
 					(unit 1)
 				)
 			)
@@ -43124,7 +42410,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6e9dc04c-53a8-478f-8e30-28e5646976f0")
-		(property "Reference" "MX40"
+		(property "Reference" "MX38"
 			(at 224.79 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43186,88 +42472,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_name "MX_SW_HS_CPG151101S11_31")
-		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
-		(at 53.34 110.49 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6fad73ff-30d3-4974-bce4-5b0d2f5a958c")
-		(property "Reference" "MX31"
-			(at 53.34 102.87 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MX_SW_HS"
-			(at 53.34 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
-			(at 53.34 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 53.34 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
-			(at 53.34 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "6ae54623-5e5c-4f8e-bc5a-b56d9da589e9")
-		)
-		(pin "1"
-			(uuid "97538f1c-134e-43db-96c6-74796206189d")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX31")
+					(reference "MX38")
 					(unit 1)
 				)
 			)
@@ -43286,7 +42491,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "707f7ba8-1b84-4186-a85b-fe38ef256c07")
-		(property "Reference" "D44"
+		(property "Reference" "D41"
 			(at 287.02 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43372,7 +42577,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D44")
+					(reference "D41")
 					(unit 1)
 				)
 			)
@@ -43391,7 +42596,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "720258d3-0fb8-41b7-8af6-5dbe00062649")
-		(property "Reference" "MX44"
+		(property "Reference" "MX42"
 			(at 300.99 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43453,7 +42658,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX44")
+					(reference "MX42")
 					(unit 1)
 				)
 			)
@@ -43472,7 +42677,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7211097b-9179-4ee9-b66c-b79b4c88ffe1")
-		(property "Reference" "MX57"
+		(property "Reference" "MX56"
 			(at 243.84 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43534,7 +42739,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX57")
+					(reference "MX56")
 					(unit 1)
 				)
 			)
@@ -43553,7 +42758,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "730727d8-a9d8-4e1a-ace4-8f8e28372e19")
-		(property "Reference" "MX79"
+		(property "Reference" "MX80"
 			(at 91.44 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43615,7 +42820,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX79")
+					(reference "MX80")
 					(unit 1)
 				)
 			)
@@ -43634,7 +42839,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73079aba-7dc2-4d07-8597-6dcb5964371e")
-		(property "Reference" "MX53"
+		(property "Reference" "MX52"
 			(at 167.64 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43696,7 +42901,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX53")
+					(reference "MX52")
 					(unit 1)
 				)
 			)
@@ -43715,7 +42920,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73316692-f2bf-440e-9f85-fdec98b54108")
-		(property "Reference" "D31"
+		(property "Reference" "D29"
 			(at 350.52 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43801,7 +43006,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D31")
+					(reference "D29")
 					(unit 1)
 				)
 			)
@@ -43820,7 +43025,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "73ad608d-8ca5-43a1-bfb6-177f48827546")
-		(property "Reference" "D34"
+		(property "Reference" "D31"
 			(at 96.52 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43906,7 +43111,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D34")
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -43925,7 +43130,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "75258a39-b5ba-4b8c-81cc-d36a759081c3")
-		(property "Reference" "MX42"
+		(property "Reference" "MX40"
 			(at 262.89 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43987,7 +43192,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX42")
+					(reference "MX40")
 					(unit 1)
 				)
 			)
@@ -44111,7 +43316,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "78a44ed5-18a2-480c-9b1c-0e4de89afe13")
-		(property "Reference" "D69"
+		(property "Reference" "D68"
 			(at 172.72 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44197,7 +43402,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D69")
+					(reference "D68")
 					(unit 1)
 				)
 			)
@@ -44321,7 +43526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c3ead11-2b11-4693-ae9f-02f24519212f")
-		(property "Reference" "D41"
+		(property "Reference" "D38"
 			(at 229.87 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44407,7 +43612,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D41")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -44426,7 +43631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7caf985d-fab5-49fd-adb2-8f656d9c1553")
-		(property "Reference" "MX30"
+		(property "Reference" "MX29"
 			(at 345.44 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44488,7 +43693,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX30")
+					(reference "MX29")
 					(unit 1)
 				)
 			)
@@ -44774,7 +43979,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82c6042f-6cd5-42cb-8b4f-290d044b6d00")
-		(property "Reference" "D25"
+		(property "Reference" "D23"
 			(at 229.87 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44860,7 +44065,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D25")
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -44879,7 +44084,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84e6afed-5cdf-4d24-85d3-5076e24231c9")
-		(property "Reference" "D66"
+		(property "Reference" "D65"
 			(at 115.57 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44965,7 +44170,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D66")
+					(reference "D65")
 					(unit 1)
 				)
 			)
@@ -44984,7 +44189,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "864c665b-50ce-4951-ad21-99e533c606c8")
-		(property "Reference" "MX36"
+		(property "Reference" "MX34"
 			(at 148.59 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45046,7 +44251,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX36")
+					(reference "MX34")
 					(unit 1)
 				)
 			)
@@ -45065,7 +44270,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "89e5ffe9-a795-42f4-9710-91efbdf0c1df")
-		(property "Reference" "D68"
+		(property "Reference" "D67"
 			(at 153.67 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45151,7 +44356,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D68")
+					(reference "D67")
 					(unit 1)
 				)
 			)
@@ -45170,7 +44375,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8cdadb13-5aae-42d7-b402-5ed31e8b9aed")
-		(property "Reference" "MX25"
+		(property "Reference" "MX24"
 			(at 243.84 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45232,7 +44437,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX25")
+					(reference "MX24")
 					(unit 1)
 				)
 			)
@@ -45356,7 +44561,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "901c7740-afde-486c-9af5-ea05e921e53b")
-		(property "Reference" "D76"
+		(property "Reference" "D75"
 			(at 350.52 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45442,7 +44647,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D76")
+					(reference "D75")
 					(unit 1)
 				)
 			)
@@ -45461,7 +44666,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "904859dc-422d-4132-927d-4a174acd6a8a")
-		(property "Reference" "D23"
+		(property "Reference" "D21"
 			(at 191.77 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45547,7 +44752,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D23")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -45566,7 +44771,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9111c2ff-b126-42d1-8b4a-1764ca0730cb")
-		(property "Reference" "D61"
+		(property "Reference" "D59"
 			(at 306.07 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45652,7 +44857,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D61")
+					(reference "D59")
 					(unit 1)
 				)
 			)
@@ -45776,7 +44981,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9526831d-ada2-4f7f-a5de-3089b134b658")
-		(property "Reference" "D54"
+		(property "Reference" "D52"
 			(at 172.72 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45862,7 +45067,88 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D54")
+					(reference "D52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "MX_SW_HS_CPG151101S11_18")
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 34.29 167.64 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9696b960-1465-4b72-8054-c9c4631ace9f")
+		(property "Reference" "MX77"
+			(at 34.29 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 34.29 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 34.29 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 34.29 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "02b28425-44a1-4d90-93a3-630906d5c909")
+		)
+		(pin "1"
+			(uuid "1a29e9c7-3014-4d12-81b2-b85f1a77abe2")
+		)
+		(instances
+			(project "FirstKeyboard"
+				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
+					(reference "MX77")
 					(unit 1)
 				)
 			)
@@ -45880,7 +45166,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9b4cd753-1628-4315-8807-23a9d7f765d1")
-		(property "Reference" "D75"
+		(property "Reference" "D74"
 			(at 287.02 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45966,7 +45252,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D75")
+					(reference "D74")
 					(unit 1)
 				)
 			)
@@ -45985,7 +45271,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9bc1ef06-8b42-4520-8102-f1b110082d08")
-		(property "Reference" "D48"
+		(property "Reference" "D46"
 			(at 58.42 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46071,7 +45357,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D48")
+					(reference "D46")
 					(unit 1)
 				)
 			)
@@ -46090,7 +45376,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d786334-7f50-49bf-9f11-6ad26afe8140")
-		(property "Reference" "MX21"
+		(property "Reference" "MX20"
 			(at 167.64 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46152,7 +45438,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX21")
+					(reference "MX20")
 					(unit 1)
 				)
 			)
@@ -46171,7 +45457,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f0ddb64-f377-4d7d-81e0-5759b6d55876")
-		(property "Reference" "MX84"
+		(property "Reference" "MX85"
 			(at 281.94 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46233,7 +45519,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX84")
+					(reference "MX85")
 					(unit 1)
 				)
 			)
@@ -46252,7 +45538,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9f98413b-75f5-4fd0-b481-2a1996cf90f0")
-		(property "Reference" "D70"
+		(property "Reference" "D69"
 			(at 191.77 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46338,7 +45624,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D70")
+					(reference "D69")
 					(unit 1)
 				)
 			)
@@ -46438,7 +45724,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0db19d8-67bc-4c41-af9a-a99dd7e26471")
-		(property "Reference" "D19"
+		(property "Reference" "D17"
 			(at 115.57 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46524,7 +45810,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D19")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -46543,7 +45829,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a21caab0-2994-4a6c-b9e9-a8bd7fe8c6a8")
-		(property "Reference" "MX50"
+		(property "Reference" "MX49"
 			(at 110.49 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46605,7 +45891,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX50")
+					(reference "MX49")
 					(unit 1)
 				)
 			)
@@ -46624,7 +45910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a4c06334-90b3-4e15-8b95-87af420d97f8")
-		(property "Reference" "MX56"
+		(property "Reference" "MX55"
 			(at 224.79 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46686,7 +45972,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX56")
+					(reference "MX55")
 					(unit 1)
 				)
 			)
@@ -46786,7 +46072,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a692c827-a3c0-4f91-956a-0a9c9605feed")
-		(property "Reference" "MX87"
+		(property "Reference" "MX88"
 			(at 345.44 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46848,7 +46134,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX87")
+					(reference "MX88")
 					(unit 1)
 				)
 			)
@@ -47061,7 +46347,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab944dce-2d62-46dd-9c58-a9fedbb84244")
-		(property "Reference" "MX33"
+		(property "Reference" "MX31"
 			(at 91.44 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47123,7 +46409,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX33")
+					(reference "MX31")
 					(unit 1)
 				)
 			)
@@ -47142,7 +46428,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab9ad9cd-14c2-450c-a366-b6610430bf93")
-		(property "Reference" "D55"
+		(property "Reference" "D53"
 			(at 191.77 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47228,7 +46514,88 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D55")
+					(reference "D53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "MX_SW_HS_CPG151101S11_18")
+		(lib_id "PCM_marbastlib-mx:MX_SW_HS_CPG151101S11")
+		(at 34.29 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aeb7d7c0-ecd1-4254-a633-c753f1d2405b")
+		(property "Reference" "MX45"
+			(at 34.29 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MX_SW_HS"
+			(at 34.29 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PCM_marbastlib-mx:SW_MX_HS_CPG151101S11_1u"
+			(at 34.29 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, normally open, two pins, 45° tilted, Kailh CPG151101S11 for Cherry MX style switches"
+			(at 34.29 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "0779cb77-d63b-4c8f-9f6f-1d6cdfe3ce04")
+		)
+		(pin "1"
+			(uuid "49ffa89e-70ac-478d-ab94-e4569a5ba36e")
+		)
+		(instances
+			(project "FirstKeyboard"
+				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
+					(reference "MX45")
 					(unit 1)
 				)
 			)
@@ -47247,7 +46614,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b0af0915-4e43-4210-a640-56808b4f4b23")
-		(property "Reference" "MX85"
+		(property "Reference" "MX86"
 			(at 307.34 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47309,7 +46676,112 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX85")
+					(reference "MX86")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "D_Small_49")
+		(lib_id "Device:D_Small")
+		(at 36.83 134.62 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b246f111-9c4c-470a-9979-30b60d47e553")
+		(property "Reference" "D45"
+			(at 39.37 133.3499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D_Small"
+			(at 39.37 135.8899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 36.83 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 134.62 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 36.83 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 36.83 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 36.83 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8386a991-3d8e-49c3-be1d-4ac41348997d")
+		)
+		(pin "1"
+			(uuid "e6d3fdf7-6b14-4e9c-ac35-76e0a8c442a2")
+		)
+		(instances
+			(project "FirstKeyboard"
+				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
+					(reference "D45")
 					(unit 1)
 				)
 			)
@@ -47328,7 +46800,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3804b38-0422-4e14-8077-0e2080dd6b41")
-		(property "Reference" "MX24"
+		(property "Reference" "MX23"
 			(at 224.79 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47390,7 +46862,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX24")
+					(reference "MX23")
 					(unit 1)
 				)
 			)
@@ -47409,7 +46881,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b67a6220-d2bc-4e22-b04f-103202547779")
-		(property "Reference" "D21"
+		(property "Reference" "D19"
 			(at 153.67 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47495,7 +46967,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D21")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -47800,7 +47272,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be3af41b-0d7c-4000-b1db-7d785b41afab")
-		(property "Reference" "MX61"
+		(property "Reference" "MX60"
 			(at 345.44 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47862,7 +47334,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX61")
+					(reference "MX60")
 					(unit 1)
 				)
 			)
@@ -47881,7 +47353,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfefa714-3f1a-4358-a105-a082f7ec3669")
-		(property "Reference" "D39"
+		(property "Reference" "D36"
 			(at 191.77 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47967,7 +47439,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D39")
+					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -47986,7 +47458,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2778bb7-7167-4adb-979a-6da183d56c26")
-		(property "Reference" "MX28"
+		(property "Reference" "MX27"
 			(at 300.99 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48048,7 +47520,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX28")
+					(reference "MX27")
 					(unit 1)
 				)
 			)
@@ -48067,7 +47539,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c335d8f2-face-4a26-a1cd-0b1581502a47")
-		(property "Reference" "MX43"
+		(property "Reference" "MX41"
 			(at 281.94 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48129,7 +47601,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX43")
+					(reference "MX41")
 					(unit 1)
 				)
 			)
@@ -48148,7 +47620,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c465cc84-38ac-498d-acd6-819acedee86d")
-		(property "Reference" "MX35"
+		(property "Reference" "MX33"
 			(at 129.54 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48210,7 +47682,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX35")
+					(reference "MX33")
 					(unit 1)
 				)
 			)
@@ -48229,7 +47701,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c7e22cf3-59a8-493f-8c22-b2372afd3c73")
-		(property "Reference" "D67"
+		(property "Reference" "D66"
 			(at 134.62 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48315,7 +47787,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D67")
+					(reference "D66")
 					(unit 1)
 				)
 			)
@@ -48544,7 +48016,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc5d103e-1d5b-4bf3-9726-c2f40744a6ed")
-		(property "Reference" "MX77"
+		(property "Reference" "MX78"
 			(at 53.34 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48606,7 +48078,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX77")
+					(reference "MX78")
 					(unit 1)
 				)
 			)
@@ -48625,7 +48097,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd87bffb-53f8-47b9-9e4f-b6cc6a63afff")
-		(property "Reference" "D28"
+		(property "Reference" "D26"
 			(at 287.02 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48711,7 +48183,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D28")
+					(reference "D26")
 					(unit 1)
 				)
 			)
@@ -48730,7 +48202,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce1dc917-bfa3-45f5-83d1-bfa5edaf5ea5")
-		(property "Reference" "MX83"
+		(property "Reference" "MX84"
 			(at 262.89 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48792,7 +48264,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX83")
+					(reference "MX84")
 					(unit 1)
 				)
 			)
@@ -48916,7 +48388,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf140bd7-7ee2-4e77-bf3b-b73960cdcc2c")
-		(property "Reference" "MX81"
+		(property "Reference" "MX82"
 			(at 186.69 160.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48978,7 +48450,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX81")
+					(reference "MX82")
 					(unit 1)
 				)
 			)
@@ -48997,7 +48469,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf36d401-f79c-4c5c-a3b4-b64f3f938ad4")
-		(property "Reference" "D26"
+		(property "Reference" "D24"
 			(at 248.92 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49083,7 +48555,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D26")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -49102,7 +48574,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1e6a7fb-c266-457d-b208-ead3e84e1c45")
-		(property "Reference" "D72"
+		(property "Reference" "D71"
 			(at 229.87 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49188,7 +48660,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D72")
+					(reference "D71")
 					(unit 1)
 				)
 			)
@@ -49288,7 +48760,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5df3cb7-fb6b-41aa-b9d2-619282835b5a")
-		(property "Reference" "D53"
+		(property "Reference" "D51"
 			(at 153.67 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49374,7 +48846,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D53")
+					(reference "D51")
 					(unit 1)
 				)
 			)
@@ -49393,7 +48865,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d5f5d741-de98-44c1-ad7d-91451ca184a4")
-		(property "Reference" "D51"
+		(property "Reference" "D49"
 			(at 115.57 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49479,7 +48951,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D51")
+					(reference "D49")
 					(unit 1)
 				)
 			)
@@ -49498,7 +48970,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d66caa43-11bb-48fc-b1d2-d663bb19fa08")
-		(property "Reference" "D64"
+		(property "Reference" "D63"
 			(at 77.47 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49584,7 +49056,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D64")
+					(reference "D63")
 					(unit 1)
 				)
 			)
@@ -49708,7 +49180,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "da0ef04c-f3c2-4d59-8d18-80517b95572b")
-		(property "Reference" "D57"
+		(property "Reference" "D55"
 			(at 229.87 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49794,7 +49266,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D57")
+					(reference "D55")
 					(unit 1)
 				)
 			)
@@ -49882,111 +49354,6 @@
 		)
 	)
 	(symbol
-		(lib_name "D_Small_67")
-		(lib_id "Device:D_Small")
-		(at 55.88 96.52 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "db8f16db-38a7-49af-87a1-8f8d2a9ab3a4")
-		(property "Reference" "D16"
-			(at 58.42 95.2499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "D_Small"
-			(at 58.42 97.7899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 55.88 96.52 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 96.52 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode, small symbol"
-			(at 55.88 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 55.88 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 55.88 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c4f4481c-f60e-418a-afc1-000309c67283")
-		)
-		(pin "1"
-			(uuid "3be8b709-94b5-447b-9ea3-4b8f57d7963d")
-		)
-		(instances
-			(project "FirstKeyboard"
-				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "D_Small_12")
 		(lib_id "Device:D_Small")
 		(at 55.88 153.67 90)
@@ -49999,7 +49366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "db9eee3c-ef9c-4079-b7b4-977e3714bd1a")
-		(property "Reference" "D63"
+		(property "Reference" "D62"
 			(at 58.42 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50085,7 +49452,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D63")
+					(reference "D62")
 					(unit 1)
 				)
 			)
@@ -50104,7 +49471,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dd9f0f1c-d37b-4407-83d6-8d90499a196a")
-		(property "Reference" "MX34"
+		(property "Reference" "MX32"
 			(at 110.49 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50166,7 +49533,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX34")
+					(reference "MX32")
 					(unit 1)
 				)
 			)
@@ -50185,7 +49552,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de08f059-8653-43b8-afea-f83f7b1e1c9f")
-		(property "Reference" "MX26"
+		(property "Reference" "MX25"
 			(at 262.89 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50247,7 +49614,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX26")
+					(reference "MX25")
 					(unit 1)
 				)
 			)
@@ -50371,7 +49738,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "deb945bb-2e39-4c1d-9c81-06df09046dc2")
-		(property "Reference" "MX22"
+		(property "Reference" "MX21"
 			(at 186.69 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50433,7 +49800,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX22")
+					(reference "MX21")
 					(unit 1)
 				)
 			)
@@ -50533,7 +49900,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df0769fb-f9f7-49ab-8c3b-00d38e3234fa")
-		(property "Reference" "MX29"
+		(property "Reference" "MX28"
 			(at 320.04 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50595,7 +49962,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX29")
+					(reference "MX28")
 					(unit 1)
 				)
 			)
@@ -50614,7 +49981,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e0506103-ee2b-4da8-983c-f2e2a2de2488")
-		(property "Reference" "D49"
+		(property "Reference" "D47"
 			(at 77.47 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50700,7 +50067,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D49")
+					(reference "D47")
 					(unit 1)
 				)
 			)
@@ -50719,7 +50086,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e364f7f2-9b69-4808-a8bc-b6cf9b3bdf8d")
-		(property "Reference" "D27"
+		(property "Reference" "D25"
 			(at 267.97 95.2499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50805,7 +50172,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D27")
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -50824,7 +50191,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e377d5fc-10d0-45be-b1ea-16e0d7999cfa")
-		(property "Reference" "D45"
+		(property "Reference" "D42"
 			(at 306.07 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50910,7 +50277,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D45")
+					(reference "D42")
 					(unit 1)
 				)
 			)
@@ -51115,7 +50482,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7ca81d4-f634-4643-9ffc-693db77a23e2")
-		(property "Reference" "MX41"
+		(property "Reference" "MX39"
 			(at 243.84 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51177,7 +50544,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX41")
+					(reference "MX39")
 					(unit 1)
 				)
 			)
@@ -51196,7 +50563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e7d8178d-a700-454e-be04-5ba355d03897")
-		(property "Reference" "MX39"
+		(property "Reference" "MX37"
 			(at 205.74 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51258,7 +50625,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX39")
+					(reference "MX37")
 					(unit 1)
 				)
 			)
@@ -51277,7 +50644,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e8dc6adf-cf6d-4ecc-a66b-bd6ce685f294")
-		(property "Reference" "D37"
+		(property "Reference" "D34"
 			(at 153.67 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51363,7 +50730,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D37")
+					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -51592,7 +50959,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb746495-81a3-4bbc-928b-20f7f78ef415")
-		(property "Reference" "D77"
+		(property "Reference" "D76"
 			(at 331.47 158.7499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51678,7 +51045,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D77")
+					(reference "D76")
 					(unit 1)
 				)
 			)
@@ -51697,7 +51064,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec9f1b68-8ff5-42ca-8c32-7b83552199ed")
-		(property "Reference" "MX55"
+		(property "Reference" "MX54"
 			(at 205.74 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51759,7 +51126,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX55")
+					(reference "MX54")
 					(unit 1)
 				)
 			)
@@ -51883,7 +51250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eed1b613-bb01-444e-b222-2c2577252939")
-		(property "Reference" "D40"
+		(property "Reference" "D37"
 			(at 210.82 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51969,7 +51336,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D40")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -52093,7 +51460,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f1ee3fc8-4515-429d-b7d5-0e8137b09894")
-		(property "Reference" "MX27"
+		(property "Reference" "MX26"
 			(at 281.94 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52155,7 +51522,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX27")
+					(reference "MX26")
 					(unit 1)
 				)
 			)
@@ -52174,7 +51541,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f202b488-ea71-460e-b06c-6773f056c05e")
-		(property "Reference" "D73"
+		(property "Reference" "D72"
 			(at 248.92 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52260,7 +51627,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D73")
+					(reference "D72")
 					(unit 1)
 				)
 			)
@@ -52279,7 +51646,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f21bdda7-0447-4cab-bc94-877c2a16c884")
-		(property "Reference" "D65"
+		(property "Reference" "D64"
 			(at 96.52 152.3999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52365,7 +51732,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D65")
+					(reference "D64")
 					(unit 1)
 				)
 			)
@@ -52384,7 +51751,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f3787e5b-257e-4caa-8776-b42bae4bde69")
-		(property "Reference" "MX54"
+		(property "Reference" "MX53"
 			(at 186.69 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52446,7 +51813,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX54")
+					(reference "MX53")
 					(unit 1)
 				)
 			)
@@ -52465,7 +51832,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4d06ae0-f508-4792-9455-d76d7b8f8c96")
-		(property "Reference" "MX86"
+		(property "Reference" "MX87"
 			(at 326.39 166.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52527,7 +51894,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX86")
+					(reference "MX87")
 					(unit 1)
 				)
 			)
@@ -52708,7 +52075,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f8d9a257-0c05-4865-8506-89a02d713eba")
-		(property "Reference" "D52"
+		(property "Reference" "D50"
 			(at 134.62 133.3499 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52794,7 +52161,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D52")
+					(reference "D50")
 					(unit 1)
 				)
 			)
@@ -52813,7 +52180,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fa258578-6fd2-4a24-a0f7-53f7e54c2aa9")
-		(property "Reference" "MX48"
+		(property "Reference" "MX47"
 			(at 72.39 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52875,7 +52242,112 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX48")
+					(reference "MX47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "D_Small_49")
+		(lib_id "Device:D_Small")
+		(at 36.83 172.72 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa45805a-6c0b-431e-a229-018266e39e07")
+		(property "Reference" "D77"
+			(at 39.37 171.4499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "D_Small"
+			(at 39.37 173.9899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 36.83 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 36.83 172.72 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode, small symbol"
+			(at 36.83 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 36.83 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 36.83 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "479c3028-514c-42a8-bd2a-f56e6fa9b974")
+		)
+		(pin "1"
+			(uuid "e16d377c-9c03-4a01-ab1b-55482ca128cb")
+		)
+		(instances
+			(project "FirstKeyboard"
+				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
+					(reference "D77")
 					(unit 1)
 				)
 			)
@@ -52894,7 +52366,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fae68d2f-602f-4d39-89e4-c83204ef8f93")
-		(property "Reference" "D46"
+		(property "Reference" "D43"
 			(at 325.12 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52980,7 +52452,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "D46")
+					(reference "D43")
 					(unit 1)
 				)
 			)
@@ -52999,7 +52471,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb650494-7261-460f-8975-18b61cdc09df")
-		(property "Reference" "MX23"
+		(property "Reference" "MX22"
 			(at 205.74 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53061,7 +52533,7 @@
 		(instances
 			(project "FirstKeyboard"
 				(path "/f7709bfd-093f-416d-8a63-f46ab020b765/273a32b4-fe44-46c8-8988-75aa039d132f"
-					(reference "MX23")
+					(reference "MX22")
 					(unit 1)
 				)
 			)
