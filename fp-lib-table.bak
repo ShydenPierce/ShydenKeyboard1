@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "YD-RP2040") (type "KiCad") (uri "/home/shyden/KiCad/Libraries/YD-RP2040-Stuff/YD-RP2040.pretty") (options "") (descr ""))
+)
