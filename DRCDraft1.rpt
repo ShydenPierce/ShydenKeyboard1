@@ -1,0 +1,38 @@
+** Drc report for FirstKeyboard.kicad_pcb **
+** Created on 2026-12-24T01:35:47 **
+** Report includes: Errors, Warnings **
+
+** Found 5 DRC violations **
+[lib_footprint_mismatch]: Footprint 'RaspberryPi_Pico_Common_THT' does not match copy in library 'Module'
+    Local override; warning
+    @(38.1000 mm, 53.6825 mm): Footprint YD-RPPico1
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(339.7138 mm, 121.9125 mm): Footprint S3
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(342.0950 mm, 83.8125 mm): Footprint S1
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(96.8263 mm, 140.9625 mm): Footprint S2
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(206.3638 mm, 160.0125 mm): Footprint S4
+
+** Found 0 unconnected pads **
+
+** Found 3 Footprint errors **
+[net_conflict]: No pad found for pin  (+5V) in schematic
+    Local override; warning
+    @(38.1000 mm, 53.6825 mm): Footprint YD-RPPico1
+[net_conflict]: No pad found for pin  (GND) in schematic
+    Local override; warning
+    @(38.1000 mm, 53.6825 mm): Footprint YD-RPPico1
+[footprint_filters_mismatch]: PCM_marbastlib-various:ROT_Alps_EC11E-Switch doesn't match symbol's footprint filters (RotaryEncoder*Switch*)
+    Local override; warning
+    @(380.1850 mm, 60.0000 mm): Footprint SW1
+
+** Ignored checks **
+    - None
+
+** End of Report **
