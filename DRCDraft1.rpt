@@ -1,8 +1,804 @@
 ** Drc report for FirstKeyboard.kicad_pcb **
-** Created on 2026-12-24T01:35:47 **
+** Created on 2026-12-24T04:43:25 **
 ** Report includes: Errors, Warnings **
 
-** Found 5 DRC violations **
+** Found 204 DRC violations **
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(85.7500 mm, 66.0000 mm): Segment of WS1 on Edge.Cuts
+    @(86.1500 mm, 65.5500 mm): Pad 1 [/LED Matrix/5V] of WS1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(85.7500 mm, 66.0000 mm): Segment of WS1 on Edge.Cuts
+    @(86.1500 mm, 64.4500 mm): Pad 2 [Net-(WS1-DOUT)] of WS1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(84.2500 mm, 64.0000 mm): Segment of WS1 on Edge.Cuts
+    @(83.8500 mm, 64.4500 mm): Pad 3 [/LED Matrix/Din] of WS1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(84.2500 mm, 64.0000 mm): Segment of WS1 on Edge.Cuts
+    @(83.8500 mm, 65.5500 mm): Pad 4 [GND] of WS1 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(36.5450 mm, 164.0000 mm): Segment of WS88 on Edge.Cuts
+    @(36.1450 mm, 164.4500 mm): Pad 1 [/LED Matrix/5V] of WS88 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(36.5450 mm, 164.0000 mm): Segment of WS88 on Edge.Cuts
+    @(36.1450 mm, 165.5500 mm): Pad 2 [unconnected-(WS88-DOUT-Pad2)] of WS88 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(38.0450 mm, 166.0000 mm): Segment of WS88 on Edge.Cuts
+    @(38.4450 mm, 165.5500 mm): Pad 3 [Net-(WS87-DOUT)] of WS88 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(38.0450 mm, 166.0000 mm): Segment of WS88 on Edge.Cuts
+    @(38.4450 mm, 164.4500 mm): Pad 4 [GND] of WS88 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(56.0950 mm, 164.0000 mm): Arc of WS87 on Edge.Cuts
+    @(55.1950 mm, 164.4500 mm): Pad 1 [/LED Matrix/5V] of WS87 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(56.0950 mm, 166.0000 mm): Arc of WS87 on Edge.Cuts
+    @(55.1950 mm, 165.5500 mm): Pad 2 [Net-(WS87-DOUT)] of WS87 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(57.0950 mm, 166.0000 mm): Segment of WS87 on Edge.Cuts
+    @(57.4950 mm, 165.5500 mm): Pad 3 [Net-(WS86-DOUT)] of WS87 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(57.0950 mm, 166.0000 mm): Segment of WS87 on Edge.Cuts
+    @(57.4950 mm, 164.4500 mm): Pad 4 [GND] of WS87 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(86.5512 mm, 164.0000 mm): Segment of WS86 on Edge.Cuts
+    @(86.1513 mm, 164.4500 mm): Pad 1 [/LED Matrix/5V] of WS86 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(86.5512 mm, 164.0000 mm): Segment of WS86 on Edge.Cuts
+    @(86.1513 mm, 165.5500 mm): Pad 2 [Net-(WS86-DOUT)] of WS86 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(88.0512 mm, 166.0000 mm): Segment of WS86 on Edge.Cuts
+    @(88.4513 mm, 165.5500 mm): Pad 3 [Net-(WS85-DOUT)] of WS86 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(88.0512 mm, 166.0000 mm): Segment of WS86 on Edge.Cuts
+    @(88.4513 mm, 164.4500 mm): Pad 4 [GND] of WS86 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(110.3637 mm, 164.0000 mm): Segment of WS85 on Edge.Cuts
+    @(109.9638 mm, 164.4500 mm): Pad 1 [/LED Matrix/5V] of WS85 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(110.3637 mm, 164.0000 mm): Segment of WS85 on Edge.Cuts
+    @(109.9638 mm, 165.5500 mm): Pad 2 [Net-(WS85-DOUT)] of WS85 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(111.8637 mm, 166.0000 mm): Segment of WS85 on Edge.Cuts
+    @(112.2638 mm, 165.5500 mm): Pad 3 [Net-(WS84-DOUT)] of WS85 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(111.8637 mm, 166.0000 mm): Segment of WS85 on Edge.Cuts
+    @(112.2638 mm, 164.4500 mm): Pad 4 [GND] of WS85 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(134.1763 mm, 164.0000 mm): Segment of WS84 on Edge.Cuts
+    @(133.7763 mm, 164.4500 mm): Pad 1 [/LED Matrix/5V] of WS84 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(134.1763 mm, 164.0000 mm): Segment of WS84 on Edge.Cuts
+    @(133.7763 mm, 165.5500 mm): Pad 2 [Net-(WS84-DOUT)] of WS84 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(135.6763 mm, 166.0000 mm): Segment of WS84 on Edge.Cuts
+    @(136.0762 mm, 165.5500 mm): Pad 3 [Net-(WS83-DOUT)] of WS84 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(135.6763 mm, 166.0000 mm): Segment of WS84 on Edge.Cuts
+    @(136.0762 mm, 164.4500 mm): Pad 4 [GND] of WS84 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(205.6138 mm, 164.0000 mm): Segment of WS83 on Edge.Cuts
+    @(205.2138 mm, 164.4500 mm): Pad 1 [/LED Matrix/5V] of WS83 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(206.1138 mm, 166.0000 mm): Arc of WS83 on Edge.Cuts
+    @(205.2138 mm, 165.5500 mm): Pad 2 [Net-(WS83-DOUT)] of WS83 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(207.1138 mm, 166.0000 mm): Segment of WS83 on Edge.Cuts
+    @(207.5137 mm, 165.5500 mm): Pad 3 [Net-(WS82-DOUT)] of WS83 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(207.1138 mm, 166.0000 mm): Segment of WS83 on Edge.Cuts
+    @(207.5137 mm, 164.4500 mm): Pad 4 [GND] of WS83 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(275.1700 mm, 164.0000 mm): Arc of WS82 on Edge.Cuts
+    @(274.2700 mm, 164.4500 mm): Pad 1 [/LED Matrix/5V] of WS82 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(274.6700 mm, 164.0000 mm): Segment of WS82 on Edge.Cuts
+    @(274.2700 mm, 165.5500 mm): Pad 2 [Net-(WS82-DOUT)] of WS82 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(276.1700 mm, 166.0000 mm): Segment of WS82 on Edge.Cuts
+    @(276.5700 mm, 165.5500 mm): Pad 3 [Net-(WS81-DOUT)] of WS82 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(276.1700 mm, 166.0000 mm): Segment of WS82 on Edge.Cuts
+    @(276.5700 mm, 164.4500 mm): Pad 4 [GND] of WS82 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(293.7200 mm, 164.0000 mm): Segment of WS81 on Edge.Cuts
+    @(293.3200 mm, 164.4500 mm): Pad 1 [/LED Matrix/5V] of WS81 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(294.2200 mm, 166.0000 mm): Arc of WS81 on Edge.Cuts
+    @(293.3200 mm, 165.5500 mm): Pad 2 [Net-(WS81-DOUT)] of WS81 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(295.2200 mm, 166.0000 mm): Segment of WS81 on Edge.Cuts
+    @(295.6200 mm, 165.5500 mm): Pad 3 [Net-(WS80-DOUT)] of WS81 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(295.2200 mm, 166.0000 mm): Segment of WS81 on Edge.Cuts
+    @(295.6200 mm, 164.4500 mm): Pad 4 [GND] of WS81 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(312.7700 mm, 164.0000 mm): Segment of WS80 on Edge.Cuts
+    @(312.3700 mm, 164.4500 mm): Pad 1 [/LED Matrix/5V] of WS80 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(312.7700 mm, 164.0000 mm): Segment of WS80 on Edge.Cuts
+    @(312.3700 mm, 165.5500 mm): Pad 2 [Net-(WS80-DOUT)] of WS80 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(314.2700 mm, 166.0000 mm): Segment of WS80 on Edge.Cuts
+    @(314.6700 mm, 165.5500 mm): Pad 3 [Net-(WS79-DOUT)] of WS80 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(314.2700 mm, 166.0000 mm): Segment of WS80 on Edge.Cuts
+    @(314.6700 mm, 164.4500 mm): Pad 4 [GND] of WS80 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(336.5825 mm, 168.7500 mm): Segment of WS79 on Edge.Cuts
+    @(336.1825 mm, 169.2000 mm): Pad 1 [/LED Matrix/5V] of WS79 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(336.5825 mm, 168.7500 mm): Segment of WS79 on Edge.Cuts
+    @(336.1825 mm, 170.3000 mm): Pad 2 [Net-(WS79-DOUT)] of WS79 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(338.0825 mm, 170.7500 mm): Segment of WS79 on Edge.Cuts
+    @(338.4825 mm, 170.3000 mm): Pad 3 [Net-(WS78-DOUT)] of WS79 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(338.0825 mm, 170.7500 mm): Segment of WS79 on Edge.Cuts
+    @(338.4825 mm, 169.2000 mm): Pad 4 [GND] of WS79 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(355.6325 mm, 168.7500 mm): Segment of WS78 on Edge.Cuts
+    @(355.2325 mm, 169.2000 mm): Pad 1 [/LED Matrix/5V] of WS78 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(355.6325 mm, 168.7500 mm): Segment of WS78 on Edge.Cuts
+    @(355.2325 mm, 170.3000 mm): Pad 2 [Net-(WS78-DOUT)] of WS78 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(357.1325 mm, 170.7500 mm): Segment of WS78 on Edge.Cuts
+    @(357.5325 mm, 170.3000 mm): Pad 3 [Net-(WS77-DOUT)] of WS78 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(357.1325 mm, 170.7500 mm): Segment of WS78 on Edge.Cuts
+    @(357.5325 mm, 169.2000 mm): Pad 4 [GND] of WS78 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(374.6825 mm, 168.7500 mm): Segment of WS77 on Edge.Cuts
+    @(374.2825 mm, 169.2000 mm): Pad 1 [/LED Matrix/5V] of WS77 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(374.6825 mm, 168.7500 mm): Segment of WS77 on Edge.Cuts
+    @(374.2825 mm, 170.3000 mm): Pad 2 [Net-(WS77-DOUT)] of WS77 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(376.1825 mm, 170.7500 mm): Segment of WS77 on Edge.Cuts
+    @(376.5825 mm, 170.3000 mm): Pad 3 [Net-(WS76-DOUT)] of WS77 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(376.1825 mm, 170.7500 mm): Segment of WS77 on Edge.Cuts
+    @(376.5825 mm, 169.2000 mm): Pad 4 [GND] of WS77 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(355.7125 mm, 149.7250 mm): Segment of WS76 on Edge.Cuts
+    @(355.3125 mm, 150.1750 mm): Pad 1 [/LED Matrix/5V] of WS76 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(355.7125 mm, 149.7250 mm): Segment of WS76 on Edge.Cuts
+    @(355.3125 mm, 151.2750 mm): Pad 2 [Net-(WS76-DOUT)] of WS76 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(356.7125 mm, 151.7250 mm): Arc of WS76 on Edge.Cuts
+    @(357.6125 mm, 151.2750 mm): Pad 3 [Net-(WS75-DOUT)] of WS76 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(357.2125 mm, 151.7250 mm): Segment of WS76 on Edge.Cuts
+    @(357.6125 mm, 150.1750 mm): Pad 4 [GND] of WS76 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(381.0250 mm, 146.9625 mm): Segment of WS75 on Edge.Cuts
+    @(381.4250 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS75 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(381.0250 mm, 146.9625 mm): Segment of WS75 on Edge.Cuts
+    @(381.4250 mm, 145.4125 mm): Pad 2 [Net-(WS75-DOUT)] of WS75 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(379.5250 mm, 144.9625 mm): Segment of WS75 on Edge.Cuts
+    @(379.1250 mm, 145.4125 mm): Pad 3 [Net-(WS74-DOUT)] of WS75 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(379.5250 mm, 144.9625 mm): Segment of WS75 on Edge.Cuts
+    @(379.1250 mm, 146.5125 mm): Pad 4 [GND] of WS75 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(325.7563 mm, 146.9625 mm): Arc of WS74 on Edge.Cuts
+    @(326.6562 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS74 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(326.2563 mm, 146.9625 mm): Segment of WS74 on Edge.Cuts
+    @(326.6562 mm, 145.4125 mm): Pad 2 [Net-(WS74-DOUT)] of WS74 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(324.7563 mm, 144.9625 mm): Segment of WS74 on Edge.Cuts
+    @(324.3562 mm, 145.4125 mm): Pad 3 [Net-(WS73-DOUT)] of WS74 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(324.7563 mm, 144.9625 mm): Segment of WS74 on Edge.Cuts
+    @(324.3562 mm, 146.5125 mm): Pad 4 [GND] of WS74 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(300.0625 mm, 146.9625 mm): Segment of WS73 on Edge.Cuts
+    @(300.4625 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS73 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(300.0625 mm, 146.9625 mm): Segment of WS73 on Edge.Cuts
+    @(300.4625 mm, 145.4125 mm): Pad 2 [Net-(WS73-DOUT)] of WS73 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(299.0625 mm, 144.9625 mm): Arc of WS73 on Edge.Cuts
+    @(298.1625 mm, 145.4125 mm): Pad 3 [Net-(WS72-DOUT)] of WS73 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(299.0625 mm, 146.9625 mm): Arc of WS73 on Edge.Cuts
+    @(298.1625 mm, 146.5125 mm): Pad 4 [GND] of WS73 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(281.0125 mm, 146.9625 mm): Segment of WS72 on Edge.Cuts
+    @(281.4125 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS72 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(281.0125 mm, 146.9625 mm): Segment of WS72 on Edge.Cuts
+    @(281.4125 mm, 145.4125 mm): Pad 2 [Net-(WS72-DOUT)] of WS72 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(279.5125 mm, 144.9625 mm): Segment of WS72 on Edge.Cuts
+    @(279.1125 mm, 145.4125 mm): Pad 3 [Net-(WS71-DOUT)] of WS72 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(279.5125 mm, 144.9625 mm): Segment of WS72 on Edge.Cuts
+    @(279.1125 mm, 146.5125 mm): Pad 4 [GND] of WS72 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(261.9625 mm, 146.9625 mm): Segment of WS71 on Edge.Cuts
+    @(262.3625 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS71 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(261.9625 mm, 146.9625 mm): Segment of WS71 on Edge.Cuts
+    @(262.3625 mm, 145.4125 mm): Pad 2 [Net-(WS71-DOUT)] of WS71 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(260.9625 mm, 144.9625 mm): Arc of WS71 on Edge.Cuts
+    @(260.0625 mm, 145.4125 mm): Pad 3 [Net-(WS70-DOUT)] of WS71 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(260.4625 mm, 144.9625 mm): Segment of WS71 on Edge.Cuts
+    @(260.0625 mm, 146.5125 mm): Pad 4 [GND] of WS71 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(242.9125 mm, 146.9625 mm): Segment of WS70 on Edge.Cuts
+    @(243.3125 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS70 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(242.9125 mm, 146.9625 mm): Segment of WS70 on Edge.Cuts
+    @(243.3125 mm, 145.4125 mm): Pad 2 [Net-(WS70-DOUT)] of WS70 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(241.9125 mm, 144.9625 mm): Arc of WS70 on Edge.Cuts
+    @(241.0125 mm, 145.4125 mm): Pad 3 [Net-(WS69-DOUT)] of WS70 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(241.4125 mm, 144.9625 mm): Segment of WS70 on Edge.Cuts
+    @(241.0125 mm, 146.5125 mm): Pad 4 [GND] of WS70 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(223.8625 mm, 146.9625 mm): Segment of WS69 on Edge.Cuts
+    @(224.2625 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS69 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(223.8625 mm, 146.9625 mm): Segment of WS69 on Edge.Cuts
+    @(224.2625 mm, 145.4125 mm): Pad 2 [Net-(WS69-DOUT)] of WS69 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(222.8625 mm, 144.9625 mm): Arc of WS69 on Edge.Cuts
+    @(221.9625 mm, 145.4125 mm): Pad 3 [Net-(WS68-DOUT)] of WS69 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(222.8625 mm, 146.9625 mm): Arc of WS69 on Edge.Cuts
+    @(221.9625 mm, 146.5125 mm): Pad 4 [GND] of WS69 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(204.8125 mm, 146.9625 mm): Segment of WS68 on Edge.Cuts
+    @(205.2125 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS68 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(204.8125 mm, 146.9625 mm): Segment of WS68 on Edge.Cuts
+    @(205.2125 mm, 145.4125 mm): Pad 2 [Net-(WS68-DOUT)] of WS68 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(203.3125 mm, 144.9625 mm): Segment of WS68 on Edge.Cuts
+    @(202.9125 mm, 145.4125 mm): Pad 3 [Net-(WS67-DOUT)] of WS68 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(203.3125 mm, 144.9625 mm): Segment of WS68 on Edge.Cuts
+    @(202.9125 mm, 146.5125 mm): Pad 4 [GND] of WS68 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(185.7625 mm, 146.9625 mm): Segment of WS67 on Edge.Cuts
+    @(186.1625 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS67 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(185.7625 mm, 146.9625 mm): Segment of WS67 on Edge.Cuts
+    @(186.1625 mm, 145.4125 mm): Pad 2 [Net-(WS67-DOUT)] of WS67 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(184.2625 mm, 144.9625 mm): Segment of WS67 on Edge.Cuts
+    @(183.8625 mm, 145.4125 mm): Pad 3 [Net-(WS66-DOUT)] of WS67 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(184.2625 mm, 144.9625 mm): Segment of WS67 on Edge.Cuts
+    @(183.8625 mm, 146.5125 mm): Pad 4 [GND] of WS67 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(166.7125 mm, 146.9625 mm): Segment of WS66 on Edge.Cuts
+    @(167.1125 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS66 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(166.7125 mm, 146.9625 mm): Segment of WS66 on Edge.Cuts
+    @(167.1125 mm, 145.4125 mm): Pad 2 [Net-(WS66-DOUT)] of WS66 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(165.2125 mm, 144.9625 mm): Segment of WS66 on Edge.Cuts
+    @(164.8125 mm, 145.4125 mm): Pad 3 [Net-(WS65-DOUT)] of WS66 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(165.2125 mm, 144.9625 mm): Segment of WS66 on Edge.Cuts
+    @(164.8125 mm, 146.5125 mm): Pad 4 [GND] of WS66 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(147.1625 mm, 146.9625 mm): Arc of WS65 on Edge.Cuts
+    @(148.0625 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS65 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(147.6625 mm, 146.9625 mm): Segment of WS65 on Edge.Cuts
+    @(148.0625 mm, 145.4125 mm): Pad 2 [Net-(WS65-DOUT)] of WS65 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(146.1625 mm, 144.9625 mm): Segment of WS65 on Edge.Cuts
+    @(145.7625 mm, 145.4125 mm): Pad 3 [Net-(WS64-DOUT)] of WS65 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(146.6625 mm, 146.9625 mm): Arc of WS65 on Edge.Cuts
+    @(145.7625 mm, 146.5125 mm): Pad 4 [GND] of WS65 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(128.6125 mm, 146.9625 mm): Segment of WS64 on Edge.Cuts
+    @(129.0125 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS64 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(128.6125 mm, 146.9625 mm): Segment of WS64 on Edge.Cuts
+    @(129.0125 mm, 145.4125 mm): Pad 2 [Net-(WS64-DOUT)] of WS64 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(127.1125 mm, 144.9625 mm): Segment of WS64 on Edge.Cuts
+    @(126.7125 mm, 145.4125 mm): Pad 3 [Net-(WS63-DOUT)] of WS64 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(127.1125 mm, 144.9625 mm): Segment of WS64 on Edge.Cuts
+    @(126.7125 mm, 146.5125 mm): Pad 4 [GND] of WS64 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(97.6562 mm, 146.9625 mm): Segment of WS63 on Edge.Cuts
+    @(98.0563 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS63 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(97.6562 mm, 146.9625 mm): Segment of WS63 on Edge.Cuts
+    @(98.0563 mm, 145.4125 mm): Pad 2 [Net-(WS63-DOUT)] of WS63 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(96.1562 mm, 144.9625 mm): Segment of WS63 on Edge.Cuts
+    @(95.7562 mm, 145.4125 mm): Pad 3 [Net-(WS62-DOUT)] of WS63 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(96.1562 mm, 144.9625 mm): Segment of WS63 on Edge.Cuts
+    @(95.7562 mm, 146.5125 mm): Pad 4 [GND] of WS63 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(57.1750 mm, 146.9625 mm): Segment of WS62 on Edge.Cuts
+    @(57.5750 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS62 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(57.1750 mm, 146.9625 mm): Segment of WS62 on Edge.Cuts
+    @(57.5750 mm, 145.4125 mm): Pad 2 [Net-(WS62-DOUT)] of WS62 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(55.6750 mm, 144.9625 mm): Segment of WS62 on Edge.Cuts
+    @(55.2750 mm, 145.4125 mm): Pad 3 [Net-(WS61-DOUT)] of WS62 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(55.6750 mm, 144.9625 mm): Segment of WS62 on Edge.Cuts
+    @(55.2750 mm, 146.5125 mm): Pad 4 [GND] of WS62 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(38.1250 mm, 146.9625 mm): Segment of WS61 on Edge.Cuts
+    @(38.5250 mm, 146.5125 mm): Pad 1 [/LED Matrix/5V] of WS61 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(37.6250 mm, 144.9625 mm): Arc of WS61 on Edge.Cuts
+    @(38.5250 mm, 145.4125 mm): Pad 2 [Net-(WS61-DOUT)] of WS61 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(37.1250 mm, 144.9625 mm): Arc of WS61 on Edge.Cuts
+    @(36.2250 mm, 145.4125 mm): Pad 3 [Net-(WS60-DOUT)] of WS61 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(36.6250 mm, 144.9625 mm): Segment of WS61 on Edge.Cuts
+    @(36.2250 mm, 146.5125 mm): Pad 4 [GND] of WS61 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(36.5450 mm, 125.7500 mm): Segment of WS60 on Edge.Cuts
+    @(36.1450 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS60 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(36.5450 mm, 125.7500 mm): Segment of WS60 on Edge.Cuts
+    @(36.1450 mm, 127.3000 mm): Pad 2 [Net-(WS60-DOUT)] of WS60 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(38.0450 mm, 127.7500 mm): Segment of WS60 on Edge.Cuts
+    @(38.4450 mm, 127.3000 mm): Pad 3 [Net-(WS59-DOUT)] of WS60 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(37.5450 mm, 125.7500 mm): Arc of WS60 on Edge.Cuts
+    @(38.4450 mm, 126.2000 mm): Pad 4 [GND] of WS60 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(55.5950 mm, 125.7500 mm): Segment of WS59 on Edge.Cuts
+    @(55.1950 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS59 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(55.5950 mm, 125.7500 mm): Segment of WS59 on Edge.Cuts
+    @(55.1950 mm, 127.3000 mm): Pad 2 [Net-(WS59-DOUT)] of WS59 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(57.0950 mm, 127.7500 mm): Segment of WS59 on Edge.Cuts
+    @(57.4950 mm, 127.3000 mm): Pad 3 [Net-(WS58-DOUT)] of WS59 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(57.0950 mm, 127.7500 mm): Segment of WS59 on Edge.Cuts
+    @(57.4950 mm, 126.2000 mm): Pad 4 [GND] of WS59 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(91.3137 mm, 125.7500 mm): Segment of WS58 on Edge.Cuts
+    @(90.9137 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS58 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(91.3137 mm, 125.7500 mm): Segment of WS58 on Edge.Cuts
+    @(90.9137 mm, 127.3000 mm): Pad 2 [Net-(WS58-DOUT)] of WS58 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(92.8137 mm, 127.7500 mm): Segment of WS58 on Edge.Cuts
+    @(93.2138 mm, 127.3000 mm): Pad 3 [Net-(WS57-DOUT)] of WS58 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(92.8137 mm, 127.7500 mm): Segment of WS58 on Edge.Cuts
+    @(93.2138 mm, 126.2000 mm): Pad 4 [GND] of WS58 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(117.5075 mm, 125.7500 mm): Segment of WS57 on Edge.Cuts
+    @(117.1075 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS57 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(117.5075 mm, 125.7500 mm): Segment of WS57 on Edge.Cuts
+    @(117.1075 mm, 127.3000 mm): Pad 2 [Net-(WS57-DOUT)] of WS57 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(119.0075 mm, 127.7500 mm): Segment of WS57 on Edge.Cuts
+    @(119.4075 mm, 127.3000 mm): Pad 3 [Net-(WS56-DOUT)] of WS57 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(119.0075 mm, 127.7500 mm): Segment of WS57 on Edge.Cuts
+    @(119.4075 mm, 126.2000 mm): Pad 4 [GND] of WS57 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(136.5575 mm, 125.7500 mm): Segment of WS56 on Edge.Cuts
+    @(136.1575 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS56 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(136.5575 mm, 125.7500 mm): Segment of WS56 on Edge.Cuts
+    @(136.1575 mm, 127.3000 mm): Pad 2 [Net-(WS56-DOUT)] of WS56 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(138.0575 mm, 127.7500 mm): Segment of WS56 on Edge.Cuts
+    @(138.4575 mm, 127.3000 mm): Pad 3 [Net-(WS55-DOUT)] of WS56 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(138.0575 mm, 127.7500 mm): Segment of WS56 on Edge.Cuts
+    @(138.4575 mm, 126.2000 mm): Pad 4 [GND] of WS56 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(155.6075 mm, 125.7500 mm): Segment of WS55 on Edge.Cuts
+    @(155.2075 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS55 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(155.6075 mm, 125.7500 mm): Segment of WS55 on Edge.Cuts
+    @(155.2075 mm, 127.3000 mm): Pad 2 [Net-(WS55-DOUT)] of WS55 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(157.1075 mm, 127.7500 mm): Segment of WS55 on Edge.Cuts
+    @(157.5075 mm, 127.3000 mm): Pad 3 [Net-(WS54-DOUT)] of WS55 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(157.1075 mm, 127.7500 mm): Segment of WS55 on Edge.Cuts
+    @(157.5075 mm, 126.2000 mm): Pad 4 [GND] of WS55 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(174.6575 mm, 125.7500 mm): Segment of WS54 on Edge.Cuts
+    @(174.2575 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS54 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(174.6575 mm, 125.7500 mm): Segment of WS54 on Edge.Cuts
+    @(174.2575 mm, 127.3000 mm): Pad 2 [Net-(WS54-DOUT)] of WS54 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(176.1575 mm, 127.7500 mm): Segment of WS54 on Edge.Cuts
+    @(176.5575 mm, 127.3000 mm): Pad 3 [Net-(WS53-DOUT)] of WS54 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(176.1575 mm, 127.7500 mm): Segment of WS54 on Edge.Cuts
+    @(176.5575 mm, 126.2000 mm): Pad 4 [GND] of WS54 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(193.7075 mm, 125.7500 mm): Segment of WS53 on Edge.Cuts
+    @(193.3075 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS53 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(193.7075 mm, 125.7500 mm): Segment of WS53 on Edge.Cuts
+    @(193.3075 mm, 127.3000 mm): Pad 2 [Net-(WS53-DOUT)] of WS53 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(194.7075 mm, 127.7500 mm): Arc of WS53 on Edge.Cuts
+    @(195.6075 mm, 127.3000 mm): Pad 3 [Net-(WS52-DOUT)] of WS53 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(195.2075 mm, 127.7500 mm): Segment of WS53 on Edge.Cuts
+    @(195.6075 mm, 126.2000 mm): Pad 4 [GND] of WS53 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(212.7575 mm, 125.7500 mm): Segment of WS52 on Edge.Cuts
+    @(212.3575 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS52 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(213.2575 mm, 127.7500 mm): Arc of WS52 on Edge.Cuts
+    @(212.3575 mm, 127.3000 mm): Pad 2 [Net-(WS52-DOUT)] of WS52 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(214.2575 mm, 127.7500 mm): Segment of WS52 on Edge.Cuts
+    @(214.6575 mm, 127.3000 mm): Pad 3 [Net-(WS51-DOUT)] of WS52 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(214.2575 mm, 127.7500 mm): Segment of WS52 on Edge.Cuts
+    @(214.6575 mm, 126.2000 mm): Pad 4 [GND] of WS52 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(231.8075 mm, 125.7500 mm): Segment of WS51 on Edge.Cuts
+    @(231.4075 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS51 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(231.8075 mm, 125.7500 mm): Segment of WS51 on Edge.Cuts
+    @(231.4075 mm, 127.3000 mm): Pad 2 [Net-(WS51-DOUT)] of WS51 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(233.3075 mm, 127.7500 mm): Segment of WS51 on Edge.Cuts
+    @(233.7075 mm, 127.3000 mm): Pad 3 [Net-(WS50-DOUT)] of WS51 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(233.3075 mm, 127.7500 mm): Segment of WS51 on Edge.Cuts
+    @(233.7075 mm, 126.2000 mm): Pad 4 [GND] of WS51 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(250.8575 mm, 125.7500 mm): Segment of WS50 on Edge.Cuts
+    @(250.4575 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS50 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(250.8575 mm, 125.7500 mm): Segment of WS50 on Edge.Cuts
+    @(250.4575 mm, 127.3000 mm): Pad 2 [Net-(WS50-DOUT)] of WS50 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(252.3575 mm, 127.7500 mm): Segment of WS50 on Edge.Cuts
+    @(252.7575 mm, 127.3000 mm): Pad 3 [Net-(WS49-DOUT)] of WS50 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(252.3575 mm, 127.7500 mm): Segment of WS50 on Edge.Cuts
+    @(252.7575 mm, 126.2000 mm): Pad 4 [GND] of WS50 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(269.9075 mm, 125.7500 mm): Segment of WS49 on Edge.Cuts
+    @(269.5075 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS49 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(269.9075 mm, 125.7500 mm): Segment of WS49 on Edge.Cuts
+    @(269.5075 mm, 127.3000 mm): Pad 2 [Net-(WS49-DOUT)] of WS49 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(271.4075 mm, 127.7500 mm): Segment of WS49 on Edge.Cuts
+    @(271.8075 mm, 127.3000 mm): Pad 3 [Net-(WS48-DOUT)] of WS49 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(271.4075 mm, 127.7500 mm): Segment of WS49 on Edge.Cuts
+    @(271.8075 mm, 126.2000 mm): Pad 4 [GND] of WS49 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(288.9575 mm, 125.7500 mm): Segment of WS48 on Edge.Cuts
+    @(288.5575 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS48 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(288.9575 mm, 125.7500 mm): Segment of WS48 on Edge.Cuts
+    @(288.5575 mm, 127.3000 mm): Pad 2 [Net-(WS48-DOUT)] of WS48 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(290.4575 mm, 127.7500 mm): Segment of WS48 on Edge.Cuts
+    @(290.8575 mm, 127.3000 mm): Pad 3 [Net-(WS47-DOUT)] of WS48 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(290.4575 mm, 127.7500 mm): Segment of WS48 on Edge.Cuts
+    @(290.8575 mm, 126.2000 mm): Pad 4 [GND] of WS48 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(308.0075 mm, 125.7500 mm): Segment of WS47 on Edge.Cuts
+    @(307.6075 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS47 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(308.5075 mm, 127.7500 mm): Arc of WS47 on Edge.Cuts
+    @(307.6075 mm, 127.3000 mm): Pad 2 [Net-(WS47-DOUT)] of WS47 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(309.5075 mm, 127.7500 mm): Segment of WS47 on Edge.Cuts
+    @(309.9075 mm, 127.3000 mm): Pad 3 [Net-(WS46-DOUT)] of WS47 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(309.5075 mm, 127.7500 mm): Segment of WS47 on Edge.Cuts
+    @(309.9075 mm, 126.2000 mm): Pad 4 [GND] of WS47 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(338.9638 mm, 125.7500 mm): Segment of WS46 on Edge.Cuts
+    @(338.5638 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS46 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(338.9638 mm, 125.7500 mm): Segment of WS46 on Edge.Cuts
+    @(338.5638 mm, 127.3000 mm): Pad 2 [Net-(WS46-DOUT)] of WS46 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(340.4638 mm, 127.7500 mm): Segment of WS46 on Edge.Cuts
+    @(340.8637 mm, 127.3000 mm): Pad 3 [Net-(WS45-DOUT)] of WS46 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(340.4638 mm, 127.7500 mm): Segment of WS46 on Edge.Cuts
+    @(340.8637 mm, 126.2000 mm): Pad 4 [GND] of WS46 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(379.4450 mm, 125.7500 mm): Segment of WS45 on Edge.Cuts
+    @(379.0450 mm, 126.2000 mm): Pad 1 [/LED Matrix/5V] of WS45 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(379.4450 mm, 125.7500 mm): Segment of WS45 on Edge.Cuts
+    @(379.0450 mm, 127.3000 mm): Pad 2 [Net-(WS45-DOUT)] of WS45 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(380.9450 mm, 127.7500 mm): Segment of WS45 on Edge.Cuts
+    @(381.3450 mm, 127.3000 mm): Pad 3 [Net-(WS44-DOUT)] of WS45 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(380.9450 mm, 127.7500 mm): Segment of WS45 on Edge.Cuts
+    @(381.3450 mm, 126.2000 mm): Pad 4 [GND] of WS45 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(381.0250 mm, 108.8625 mm): Segment of WS44 on Edge.Cuts
+    @(381.4250 mm, 108.4125 mm): Pad 1 [/LED Matrix/5V] of WS44 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(381.0250 mm, 108.8625 mm): Segment of WS44 on Edge.Cuts
+    @(381.4250 mm, 107.3125 mm): Pad 2 [Net-(WS44-DOUT)] of WS44 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.1520 mm)
+    Rule: board setup constraints edge; error
+    @(380.0250 mm, 106.8625 mm): Arc of WS44 on Edge.Cuts
+    @(379.1250 mm, 107.3125 mm): Pad 3 [Net-(WS43-DOUT)] of WS44 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(379.5250 mm, 106.8625 mm): Segment of WS44 on Edge.Cuts
+    @(379.1250 mm, 108.4125 mm): Pad 4 [GND] of WS44 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(347.6875 mm, 108.8625 mm): Segment of WS43 on Edge.Cuts
+    @(348.0875 mm, 108.4125 mm): Pad 1 [/LED Matrix/5V] of WS43 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(347.6875 mm, 108.8625 mm): Segment of WS43 on Edge.Cuts
+    @(348.0875 mm, 107.3125 mm): Pad 2 [Net-(WS43-DOUT)] of WS43 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(346.1875 mm, 106.8625 mm): Segment of WS43 on Edge.Cuts
+    @(345.7875 mm, 107.3125 mm): Pad 3 [Net-(WS42-DOUT)] of WS43 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(346.1875 mm, 106.8625 mm): Segment of WS43 on Edge.Cuts
+    @(345.7875 mm, 108.4125 mm): Pad 4 [GND] of WS43 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(323.8750 mm, 108.8625 mm): Segment of WS42 on Edge.Cuts
+    @(324.2750 mm, 108.4125 mm): Pad 1 [/LED Matrix/5V] of WS42 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(323.8750 mm, 108.8625 mm): Segment of WS42 on Edge.Cuts
+    @(324.2750 mm, 107.3125 mm): Pad 2 [Net-(WS42-DOUT)] of WS42 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(322.3750 mm, 106.8625 mm): Segment of WS42 on Edge.Cuts
+    @(321.9750 mm, 107.3125 mm): Pad 3 [Net-(WS41-DOUT)] of WS42 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(322.3750 mm, 106.8625 mm): Segment of WS42 on Edge.Cuts
+    @(321.9750 mm, 108.4125 mm): Pad 4 [GND] of WS42 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(304.8250 mm, 108.8625 mm): Segment of WS41 on Edge.Cuts
+    @(305.2250 mm, 108.4125 mm): Pad 1 [/LED Matrix/5V] of WS41 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(304.8250 mm, 108.8625 mm): Segment of WS41 on Edge.Cuts
+    @(305.2250 mm, 107.3125 mm): Pad 2 [Net-(WS41-DOUT)] of WS41 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(303.3250 mm, 106.8625 mm): Segment of WS41 on Edge.Cuts
+    @(302.9250 mm, 107.3125 mm): Pad 3 [Net-(WS40-DOUT)] of WS41 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(303.3250 mm, 106.8625 mm): Segment of WS41 on Edge.Cuts
+    @(302.9250 mm, 108.4125 mm): Pad 4 [GND] of WS41 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(285.7750 mm, 108.8625 mm): Segment of WS40 on Edge.Cuts
+    @(286.1750 mm, 108.4125 mm): Pad 1 [/LED Matrix/5V] of WS40 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(285.7750 mm, 108.8625 mm): Segment of WS40 on Edge.Cuts
+    @(286.1750 mm, 107.3125 mm): Pad 2 [Net-(WS40-DOUT)] of WS40 on B.Cu
+[copper_edge_clearance]: Board edge clearance violation (board setup constraints edge clearance 0.2200 mm; actual 0.0500 mm)
+    Rule: board setup constraints edge; error
+    @(284.2750 mm, 106.8625 mm): Segment of WS40 on Edge.Cuts
+    @(283.8750 mm, 107.3125 mm): Pad 3 [Net-(WS39-DOUT)] of WS40 on B.Cu
 [lib_footprint_mismatch]: Footprint 'RaspberryPi_Pico_Common_THT' does not match copy in library 'Module'
     Local override; warning
     @(38.1000 mm, 53.6825 mm): Footprint YD-RPPico1

@@ -3989,7 +3989,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 52.07 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3999,7 +3999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 38.1 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4074,7 +4074,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 274.32 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4084,7 +4084,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 260.35 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4159,7 +4159,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 147.32 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4169,7 +4169,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 133.35 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4244,7 +4244,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 337.82 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4254,7 +4254,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 323.85 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4329,7 +4329,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 242.57 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4339,7 +4339,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 228.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -4414,7 +4414,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 83.82 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4424,7 +4424,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 69.85 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -4499,7 +4499,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 52.07 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4509,7 +4509,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 38.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -4584,7 +4584,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 179.07 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4594,7 +4594,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 165.1 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4669,7 +4669,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 464.82 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4679,7 +4679,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 450.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -4754,7 +4754,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 369.57 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4764,7 +4764,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 355.6 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -4839,7 +4839,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 496.57 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4849,7 +4849,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 482.6 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4924,7 +4924,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 464.82 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4934,7 +4934,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 450.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5009,7 +5009,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 274.32 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5019,7 +5019,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 260.35 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5094,7 +5094,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 433.07 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5104,7 +5104,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 419.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5179,7 +5179,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 52.07 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5189,7 +5189,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 38.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5264,7 +5264,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 433.07 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5274,7 +5274,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 419.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -5349,7 +5349,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 337.82 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5359,7 +5359,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 323.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5434,7 +5434,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 115.57 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5444,7 +5444,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 101.6 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5519,7 +5519,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 401.32 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5529,7 +5529,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 387.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5604,7 +5604,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 496.57 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5614,7 +5614,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 482.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -5689,7 +5689,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 274.32 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5699,7 +5699,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 260.35 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5774,7 +5774,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 210.82 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5784,7 +5784,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 196.85 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -5859,7 +5859,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 337.82 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5869,7 +5869,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 323.85 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5944,7 +5944,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 528.32 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5954,7 +5954,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 514.35 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6029,7 +6029,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 306.07 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6039,7 +6039,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 292.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -6114,7 +6114,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 306.07 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6124,7 +6124,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 292.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6199,7 +6199,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 147.32 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6209,7 +6209,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 133.35 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6284,7 +6284,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 242.57 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6294,7 +6294,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 228.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -6369,7 +6369,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 401.32 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6379,7 +6379,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 387.35 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6454,7 +6454,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 83.82 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6464,7 +6464,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 69.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6539,7 +6539,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 115.57 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6549,7 +6549,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 101.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6624,7 +6624,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 147.32 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6634,7 +6634,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 133.35 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6709,7 +6709,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 433.07 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6719,7 +6719,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 419.1 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6794,7 +6794,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 369.57 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6804,7 +6804,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 355.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6879,7 +6879,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 83.82 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6889,7 +6889,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 69.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -6964,7 +6964,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 401.32 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6974,7 +6974,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 387.35 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7049,7 +7049,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 337.82 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7059,7 +7059,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 323.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7134,7 +7134,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 83.82 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7144,7 +7144,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 69.85 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7219,7 +7219,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 369.57 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7229,7 +7229,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 355.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7304,7 +7304,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 306.07 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7314,7 +7314,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 292.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7389,7 +7389,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 306.07 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7399,7 +7399,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 292.1 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7474,7 +7474,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 242.57 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7484,7 +7484,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 228.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -7559,7 +7559,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 306.07 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7569,7 +7569,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 292.1 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7644,7 +7644,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 464.82 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7654,7 +7654,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 450.85 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7729,7 +7729,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 179.07 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7739,7 +7739,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 165.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -7814,7 +7814,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 369.57 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7824,7 +7824,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 355.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7899,7 +7899,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 464.82 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7909,7 +7909,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 450.85 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -7984,7 +7984,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 401.32 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7994,7 +7994,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 387.35 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8069,7 +8069,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 464.82 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8079,7 +8079,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 450.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8154,7 +8154,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 433.07 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8164,7 +8164,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 419.1 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8239,7 +8239,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 496.57 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8249,7 +8249,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 482.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8324,7 +8324,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 115.57 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8334,7 +8334,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 101.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8409,7 +8409,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 210.82 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8419,7 +8419,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 196.85 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8494,7 +8494,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 528.32 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8504,7 +8504,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 514.35 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -8579,7 +8579,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 179.07 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8589,7 +8589,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 165.1 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -8664,7 +8664,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 464.82 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8674,7 +8674,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 450.85 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8749,7 +8749,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 179.07 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8759,7 +8759,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 165.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8834,7 +8834,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 242.57 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8844,7 +8844,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 228.6 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -8919,7 +8919,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 83.82 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8929,7 +8929,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 69.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9004,7 +9004,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 147.32 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9014,7 +9014,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 133.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9089,7 +9089,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 369.57 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9099,7 +9099,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 355.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9174,7 +9174,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 433.07 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9184,7 +9184,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 419.1 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -9259,7 +9259,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 528.32 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9269,7 +9269,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 514.35 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -9344,7 +9344,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 210.82 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9354,7 +9354,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 196.85 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9429,7 +9429,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 210.82 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9439,7 +9439,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 196.85 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9514,7 +9514,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 306.07 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9524,7 +9524,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 292.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -9599,7 +9599,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 52.07 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9609,7 +9609,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 38.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9684,7 +9684,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 496.57 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9694,7 +9694,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 482.6 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9769,7 +9769,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 401.32 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9779,7 +9779,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 387.35 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9854,7 +9854,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 147.32 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9864,7 +9864,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 133.35 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9939,7 +9939,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 496.57 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9949,7 +9949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 482.6 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -10024,7 +10024,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 528.32 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10034,7 +10034,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 514.35 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10109,7 +10109,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 115.57 112.9598 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10119,7 +10119,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 101.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -10194,7 +10194,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 496.57 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10204,7 +10204,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 482.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10279,7 +10279,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 433.07 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10289,7 +10289,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 419.1 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -10364,7 +10364,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 210.82 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10374,7 +10374,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 196.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10449,7 +10449,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 274.32 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10459,7 +10459,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 260.35 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10534,7 +10534,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 115.57 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10544,7 +10544,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 101.6 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10619,7 +10619,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 179.07 98.6946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10629,7 +10629,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 165.1 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -10704,7 +10704,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 337.82 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10714,7 +10714,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 323.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10789,7 +10789,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 242.57 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10799,7 +10799,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 228.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10874,7 +10874,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 242.57 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10884,7 +10884,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 228.6 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -10959,7 +10959,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 369.57 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10969,7 +10969,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 355.6 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11044,7 +11044,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 274.32 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11054,7 +11054,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 260.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11129,7 +11129,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 401.32 77.3998 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11139,7 +11139,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 387.35 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11214,7 +11214,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 274.32 41.8398 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11224,7 +11224,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 260.35 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -11299,7 +11299,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 528.32 63.1346 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11309,7 +11309,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 514.35 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -11384,7 +11384,7 @@
 				)
 			)
 		)
-		(property "Value" "SK6812MINI-E"
+		(property "Value" "WS2812B-2020"
 			(at 337.82 134.2546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11394,7 +11394,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SilkscreenEdits:LED_SK6812MINI-E_3.2x2.8mm_P1.5mm_ReverseMount"
+		(property "Footprint" "PCM_marbastlib-xp-various:LED_WS2812_2020_rearmount"
 			(at 323.85 137.16 0)
 			(hide yes)
 			(show_name no)
