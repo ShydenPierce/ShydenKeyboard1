@@ -63,7 +63,7 @@
           "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 2,
+          "pad_connection": 1,
           "remove_islands": 0,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
@@ -760,7 +760,7 @@
         "uuid": "f7709bfd-093f-416d-8a63-f46ab020b765"
       }
     ],
-    "used_designators": "#PWR1-2,D1-174,ECD1,H1-19,LED2-12,MX1-174,S1-8,SW1-90,U1-2,WS1-96,YD\\-RP1,YD\\-RPPico1",
+    "used_designators": "#PWR1-2,C1-88,D1-174,ECD1,H1-19,LED2-12,MX1-174,S1-8,SW1-90,U1-2,WS1-96,YD\\-RP1,YD\\-RPPico1",
     "variants": []
   },
   "sheets": [

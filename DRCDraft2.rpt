@@ -1,0 +1,53 @@
+** Drc report for FirstKeyboard.kicad_pcb **
+** Created on 2026-12-25T06:16:02 **
+** Report includes: Errors, Warnings **
+
+** Found 11 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(20.0000 mm, 40.5000 mm): Zone [GND] on B.Cu, priority 0
+    @(57.6525 mm, 100.0900 mm): PTH pad 23 [GND] of YD-RPPico1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(20.0000 mm, 40.5000 mm): Zone [GND] on B.Cu, priority 0
+    @(57.6525 mm, 87.3900 mm): PTH pad 28 [GND] of YD-RPPico1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(20.0000 mm, 40.5000 mm): Zone [GND] on B.Cu, priority 0
+    @(139.5938 mm, 169.2600 mm): Pad 4 [GND] of WS81 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(20.0000 mm, 40.5000 mm): Zone [GND] on B.Cu, priority 0
+    @(211.0313 mm, 169.2600 mm): Pad 4 [GND] of WS82 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(20.0000 mm, 40.5000 mm): Zone [GND] on B.Cu, priority 0
+    @(65.7750 mm, 61.2975 mm): Pad 1 [GND] of U1 on B.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(20.0000 mm, 40.5000 mm): Zone [GND] on B.Cu, priority 0
+    @(65.7750 mm, 59.9975 mm): Pad 3 [GND] of U1 on B.Cu
+[lib_footprint_mismatch]: Footprint 'RaspberryPi_Pico_Common_THT' does not match copy in library 'Module'
+    Local override; warning
+    @(39.8725 mm, 56.9100 mm): Footprint YD-RPPico1
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(98.7688 mm, 145.9600 mm): Footprint S3
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(341.6563 mm, 126.9100 mm): Footprint S2
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(344.0375 mm, 88.8100 mm): Footprint S1
+[missing_courtyard]: Footprint has no courtyard defined
+    Local override; warning
+    @(208.3063 mm, 165.0100 mm): Footprint S4
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - None
+
+** End of Report **
